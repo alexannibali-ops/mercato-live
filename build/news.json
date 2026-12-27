@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T00:28:25.558780+01:00",
+ "generated_at": "2026-12-27T03:47:05.464445+01:00",
  "articles": [
   {
    "title": "Calciomercato Juventus h24 - Il City apre al prestito di Aït-Nouri. Yildiz, due di picche, Bernasconi vuole la Juve! Fissato il prezzo per Zhegrova. Sondaggio per Leoni. Anche lo Sporting su Gatti",
@@ -11,9 +11,9 @@
    "published": "2026-12-26T22:40:00+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/c9/c9388de703f04b014dd7c3cbe26c324d-51108-oooz0000.jpeg",
    "id": "6b32d750bceb",
-   "age_minutes": 48,
+   "age_minutes": 247,
    "also": [],
-   "score": 11.93
+   "score": 11.0
   },
   {
    "title": "Calciomercato Milan: il punto di Bianchin. Van Dijk, Endrick e il rinnovo di Rabiot",
@@ -25,9 +25,9 @@
    "published": "2026-12-26T23:04:43+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/1b/1be751bfadf57bf5944f777b3dcbb2b5-99035-oooz0000.jpeg",
    "id": "a015d301709b",
-   "age_minutes": 23,
+   "age_minutes": 222,
    "also": [],
-   "score": 11.065
+   "score": 10.101
   },
   {
    "title": "Calciomercato no stop - Indiscrezioni, trattative e retroscena del 26 dicembre",
@@ -39,9 +39,28 @@
    "published": "2026-12-26T23:00:54+00:00",
    "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/2e/2eeb02f2e99ad107b14e529564f1dea8-78096-oooz0000.jpeg",
    "id": "908a8018bc3f",
-   "age_minutes": 27,
+   "age_minutes": 226,
    "also": [],
-   "score": 10.594
+   "score": 9.635
+  },
+  {
+   "title": "Calciomercato Juventus h24 - Juve su Dorgu, occasione Hojbjerg? Per gli esterni piace anche Mitchell",
+   "link": "https://www.tuttojuve.com/altre-notizie/calciomercato-juventus-h24-juve-su-dorgu-occasione-hojbjerg-per-gli-esterni-piace-anche-mitchell-805821",
+   "summary": "01: 30 - Pochettino chiede guerrieri, la Juve osserva - (Leggi qui) 01:15 - Juve, piace Mitchell - (Leggi qui) 01:00 - Hojbjerg a due milioni? - (Leggi qui) 00:15 - Juve, chieste informazioni per Dorgu - (Leggi qui)…",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-27T00:20:51+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/ef/ef78d985e28b95449f957f4bcce88068-48139-oooz0000.jpeg",
+   "id": "d42951268afa",
+   "age_minutes": 146,
+   "also": [
+    {
+     "source": "TuttoJuve",
+     "link": "https://www.tuttojuve.com/calciomercato/juventus-piace-tyrick-mitchell-occasione-scadenza-ostacolo-805751"
+    }
+   ],
+   "score": 9.039
   },
   {
    "title": "Inter dopo un mercato estivo sbagliato ora due colpi. Oggi meglio Soule di Dybala. E se la spuntasse Inzaghi tra Spalletti e Conte? Gli errori di Paratici",
@@ -53,9 +72,9 @@
    "published": "2026-12-26T23:00:01+00:00",
    "image": "",
    "id": "d2ba50553932",
-   "age_minutes": 28,
+   "age_minutes": 227,
    "also": [],
-   "score": 8.789
+   "score": 7.832
   },
   {
    "title": "João Mário e la Fiorentina: possibile riscatto per gennaio?",
@@ -67,9 +86,23 @@
    "published": "2026-12-26T23:00:54+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/7f/7f98c68ffe74a058cbbd07b7989c19f1-39011-oooz0000.jpeg",
    "id": "52a106bd4fd9",
-   "age_minutes": 27,
+   "age_minutes": 226,
    "also": [],
-   "score": 8.644
+   "score": 7.685
+  },
+  {
+   "title": "Juventus, la priorità di Spalletti e triplo addio a gennaio | CM",
+   "link": "https://www.calciomercato.it/2026/12/26/juventus-la-priorita-di-spalletti-e-triplo-addio-a-gennaio-cm/",
+   "summary": "L'articolo Juventus, la priorità di Spalletti e triplo addio a gennaio | CM proviene da CalcioMercato.it .",
+   "source": "Calciomercato.it",
+   "source_weight": 1.2,
+   "scope": "generalista",
+   "published": "2026-12-26T18:17:18+00:00",
+   "image": "",
+   "id": "44e8f7ec2950",
+   "age_minutes": 509,
+   "also": [],
+   "score": 7.316
   },
   {
    "title": "Basterà il mercato ad aiutare Allegri a rilanciare la squadra? Vota il nostro sondaggio",
@@ -81,51 +114,23 @@
    "published": "2026-12-26T23:00:22+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/13/13122e69368c8129bea365edd7a500e0-20943-oooz0000.jpeg",
    "id": "9b3fbc1ce530",
-   "age_minutes": 28,
+   "age_minutes": 226,
    "also": [],
-   "score": 8.041
+   "score": 7.083
   },
   {
-   "title": "Juventus, la priorità di Spalletti e triplo addio a gennaio | CM",
-   "link": "https://www.calciomercato.it/2026/12/26/juventus-la-priorita-di-spalletti-e-triplo-addio-a-gennaio-cm/",
-   "summary": "L'articolo Juventus, la priorità di Spalletti e triplo addio a gennaio | CM proviene da CalcioMercato.it .",
+   "title": "Infortunio Thuram, cambiano i tempi di recupero: colpo di scena Juve",
+   "link": "https://www.calciomercato.it/2026/12/26/infortunio-thuram-cambiano-i-tempi-di-recupero-colpo-di-scena-juve/",
+   "summary": "L'articolo Infortunio Thuram, cambiano i tempi di recupero: colpo di scena Juve proviene da CalcioMercato.it .",
    "source": "Calciomercato.it",
    "source_weight": 1.2,
    "scope": "generalista",
-   "published": "2026-12-26T18:17:18+00:00",
+   "published": "2026-12-26T16:26:35+00:00",
    "image": "",
-   "id": "44e8f7ec2950",
-   "age_minutes": 311,
+   "id": "c80c61e3981e",
+   "age_minutes": 620,
    "also": [],
-   "score": 7.952
-  },
-  {
-   "title": "Arezzo, Caserta: \"Mercato? Tanto poi gli affari si faranno nell'ultima settimana...\"",
-   "link": "https://www.tuttomercatoweb.com/serie-b/arezzo-caserta-mercato-affari-ultima-settimana-2307303",
-   "summary": "L'allenatore dell'Arezzo, Fabio Caserta, è intervenuto alla vigilia della sfida contro il Vicenza per presentare la gara valida per la 19^ giornata di Serie B.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T23:23:00+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/13/130a4099e56bef18af062deca34647a1-50964-oooz0000.jpeg",
-   "id": "3b2eb1eb3aba",
-   "age_minutes": 5,
-   "also": [],
-   "score": 7.919
-  },
-  {
-   "title": "Ciclismo in lutto, è morto Ernesto Colnago, addio al maestro delle due ruote",
-   "link": "https://www.tuttomercatoweb.com/altre-notizie/ciclismo-lutto-morto-ernesto-colnago-addio-maestro-ruote-2307325",
-   "summary": "Il mondo del ciclismo e dello sport e della manifattura italiana piange la scomparsa di una delle sue icone più luminose, nel giorno di Santo Stefano si è spento all'età di novantaquattro anni Ernesto Colnago, il…",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T23:19:10+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/8c/8c0703169b400c6db64a2a4e5373c97d-14932-oooz0000.jpeg",
-   "id": "446c06b8a551",
-   "age_minutes": 9,
-   "also": [],
-   "score": 7.897
+   "score": 7.033
   },
   {
    "title": "\"Napoletani\" in prestito: il punto su Prisco, Esposito, Garofalo, Ferrante, Rodrigues",
@@ -137,42 +142,28 @@
    "published": "2026-12-26T20:45:00+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/49/49677b4951a4bc4d17a07bc303a17bdd-83446-oooz0000.jpeg",
    "id": "d0c7dc61c3e6",
-   "age_minutes": 163,
+   "age_minutes": 362,
    "also": [
     {
      "source": "TuttoNapoli",
      "link": "https://www.tuttonapoli.net/notizie/napoletani-prestito-punto-ambrosino-rao-obaretin-665786"
     }
    ],
-   "score": 7.759
+   "score": 6.971
   },
   {
-   "title": "Juventus Next Gen, occhi sul classe 2005 Bonetti: è in scadenza, pure il Lecco interessato",
-   "link": "https://www.tuttomercatoweb.com/serie-c/juventus-next-gen-occhi-classe-2005-bonetti-scadenza-lecco-interessato-2307298",
-   "summary": "La Juventus Next Gen continua a scandagliare la Serie D alla ricerca di giovani talenti da far crescere in casa e, secondo quanto riportato da TuttoC.",
+   "title": "Arezzo, Caserta: \"Mercato? Tanto poi gli affari si faranno nell'ultima settimana...\"",
+   "link": "https://www.tuttomercatoweb.com/serie-b/arezzo-caserta-mercato-affari-ultima-settimana-2307303",
+   "summary": "L'allenatore dell'Arezzo, Fabio Caserta, è intervenuto alla vigilia della sfida contro il Vicenza per presentare la gara valida per la 19^ giornata di Serie B.",
    "source": "TuttoMercatoWeb",
    "source_weight": 1.3,
    "scope": "generalista",
-   "published": "2026-12-26T22:45:17+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/54/5430c5610a64506469710a4e0b820d55-59374-oooz0000.jpeg",
-   "id": "e5edc47b0301",
-   "age_minutes": 43,
+   "published": "2026-12-26T23:23:00+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/13/130a4099e56bef18af062deca34647a1-50964-oooz0000.jpeg",
+   "id": "3b2eb1eb3aba",
+   "age_minutes": 204,
    "also": [],
-   "score": 7.708
-  },
-  {
-   "title": "Samu Aghehowa fa gola alle big di Premier League, ma il Porto lavora al rinnovo",
-   "link": "https://www.tuttomercatoweb.com/calcio-estero/samu-aghehowa-gola-big-premier-league-porto-lavora-rinnovo-2307257",
-   "summary": "Cinquantacinque gol in 92 presenze con la maglia del Porto e un futuro ancora tutto da scrivere.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T22:38:57+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/05/05c3d0cb4eca4c561bf1c8a7119f64eb-81563-oooz0000.jpeg",
-   "id": "b3bfb7780682",
-   "age_minutes": 49,
-   "also": [],
-   "score": 7.674
+   "score": 6.929
   },
   {
    "title": "Politano apre al Besiktas! Romano chiarisce: \"Ad oggi però non c'è trattativa col Napoli\"",
@@ -184,65 +175,23 @@
    "published": "2026-12-26T19:30:00+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/cd/cd588b7bc3a89136fa5668fcbe9bd5ac-30273-oooz0000.jpeg",
    "id": "7d8606db065e",
-   "age_minutes": 238,
+   "age_minutes": 437,
    "also": [],
-   "score": 7.635
+   "score": 6.928
   },
   {
-   "title": "Alessandro Canovi: “Napoli e Roma, serve il mercato. Fiorentina? Già speso tanto in estate. Gattuso, 2026 schizofrenico”",
-   "link": "https://www.tuttomercatoweb.com/a-tu-per-tu/alessandro-canovi-napoli-roma-serve-mercato-fiorentina-speso-estate-gattuso-2026-schizofrenico-2307314",
-   "summary": "“Chi deve fare mercato? Il Napoli sicuro.",
+   "title": "Ciclismo in lutto, è morto Ernesto Colnago, addio al maestro delle due ruote",
+   "link": "https://www.tuttomercatoweb.com/altre-notizie/ciclismo-lutto-morto-ernesto-colnago-addio-maestro-ruote-2307325",
+   "summary": "Il mondo del ciclismo e dello sport e della manifattura italiana piange la scomparsa di una delle sue icone più luminose, nel giorno di Santo Stefano si è spento all'età di novantaquattro anni Ernesto Colnago, il…",
    "source": "TuttoMercatoWeb",
    "source_weight": 1.3,
    "scope": "generalista",
-   "published": "2026-12-26T22:30:49+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/f1/f161b50ac37be5ee0720e5e1c3880d44-90239-oooz0000.jpeg",
-   "id": "092b5e17b0f1",
-   "age_minutes": 57,
+   "published": "2026-12-26T23:19:10+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/8c/8c0703169b400c6db64a2a4e5373c97d-14932-oooz0000.jpeg",
+   "id": "446c06b8a551",
+   "age_minutes": 207,
    "also": [],
-   "score": 7.631
-  },
-  {
-   "title": "Una rivoluzione inevitabile. Il futuro del calcio(mercato) sarà sempre più in mano all'AI",
-   "link": "https://www.tuttomercatoweb.com/serie-a/rivoluzione-inevitabile-calcio-mercato-mano-2294996",
-   "summary": "Per certi versi non possiamo sottrarci.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T22:30:00+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/80/80df4eb895af3136bf089667917b2b72-03235-oooz0000.jpeg",
-   "id": "e69e0ac5841f",
-   "age_minutes": 58,
-   "also": [],
-   "score": 7.626
-  },
-  {
-   "title": "Il Marotta pensiero, tra politica del calcio e mercato dell'Inter",
-   "link": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/marotta-pensiero-politica-calcio-mercato-inter-2307311",
-   "summary": "Molti i temi trattati dal presidente dell'Inter, Beppe Marotta, nell'intervista rilasciata a Sky e andata in onda in giornata.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T22:26:00+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/4c/4cf82b4b2bf7773142f5d7befba74fa0-13969-oooz0000.jpeg",
-   "id": "abc541a6d24d",
-   "age_minutes": 62,
-   "also": [],
-   "score": 7.605
-  },
-  {
-   "title": "Infortunio Thuram, cambiano i tempi di recupero: colpo di scena Juve",
-   "link": "https://www.calciomercato.it/2026/12/26/infortunio-thuram-cambiano-i-tempi-di-recupero-colpo-di-scena-juve/",
-   "summary": "L'articolo Infortunio Thuram, cambiano i tempi di recupero: colpo di scena Juve proviene da CalcioMercato.it .",
-   "source": "Calciomercato.it",
-   "source_weight": 1.2,
-   "scope": "generalista",
-   "published": "2026-12-26T16:26:35+00:00",
-   "image": "",
-   "id": "c80c61e3981e",
-   "age_minutes": 421,
-   "also": [],
-   "score": 7.575
+   "score": 6.913
   },
   {
    "title": "\"Napoletani\" in prestito: il punto su Cajuste, Lindstrom, Ngonge, Mazzocchi, Folorunsho",
@@ -254,9 +203,79 @@
    "published": "2026-12-26T18:45:00+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/11/111af124d92589061aa10ab5318544fa-80691-oooz0000.jpeg",
    "id": "cbf27beb7ccc",
-   "age_minutes": 283,
+   "age_minutes": 482,
    "also": [],
-   "score": 7.457
+   "score": 6.794
+  },
+  {
+   "title": "Juventus Next Gen, occhi sul classe 2005 Bonetti: è in scadenza, pure il Lecco interessato",
+   "link": "https://www.tuttomercatoweb.com/serie-c/juventus-next-gen-occhi-classe-2005-bonetti-scadenza-lecco-interessato-2307298",
+   "summary": "La Juventus Next Gen continua a scandagliare la Serie D alla ricerca di giovani talenti da far crescere in casa e, secondo quanto riportato da TuttoC.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T22:45:17+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/54/5430c5610a64506469710a4e0b820d55-59374-oooz0000.jpeg",
+   "id": "e5edc47b0301",
+   "age_minutes": 241,
+   "also": [],
+   "score": 6.771
+  },
+  {
+   "title": "Samu Aghehowa fa gola alle big di Premier League, ma il Porto lavora al rinnovo",
+   "link": "https://www.tuttomercatoweb.com/calcio-estero/samu-aghehowa-gola-big-premier-league-porto-lavora-rinnovo-2307257",
+   "summary": "Cinquantacinque gol in 92 presenze con la maglia del Porto e un futuro ancora tutto da scrivere.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T22:38:57+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/05/05c3d0cb4eca4c561bf1c8a7119f64eb-81563-oooz0000.jpeg",
+   "id": "b3bfb7780682",
+   "age_minutes": 248,
+   "also": [],
+   "score": 6.745
+  },
+  {
+   "title": "Alessandro Canovi: “Napoli e Roma, serve il mercato. Fiorentina? Già speso tanto in estate. Gattuso, 2026 schizofrenico”",
+   "link": "https://www.tuttomercatoweb.com/a-tu-per-tu/alessandro-canovi-napoli-roma-serve-mercato-fiorentina-speso-estate-gattuso-2026-schizofrenico-2307314",
+   "summary": "“Chi deve fare mercato? Il Napoli sicuro.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T22:30:49+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/f1/f161b50ac37be5ee0720e5e1c3880d44-90239-oooz0000.jpeg",
+   "id": "092b5e17b0f1",
+   "age_minutes": 256,
+   "also": [],
+   "score": 6.713
+  },
+  {
+   "title": "Una rivoluzione inevitabile. Il futuro del calcio(mercato) sarà sempre più in mano all'AI",
+   "link": "https://www.tuttomercatoweb.com/serie-a/rivoluzione-inevitabile-calcio-mercato-mano-2294996",
+   "summary": "Per certi versi non possiamo sottrarci.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T22:30:00+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/80/80df4eb895af3136bf089667917b2b72-03235-oooz0000.jpeg",
+   "id": "e69e0ac5841f",
+   "age_minutes": 257,
+   "also": [],
+   "score": 6.709
+  },
+  {
+   "title": "Il Marotta pensiero, tra politica del calcio e mercato dell'Inter",
+   "link": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/marotta-pensiero-politica-calcio-mercato-inter-2307311",
+   "summary": "Molti i temi trattati dal presidente dell'Inter, Beppe Marotta, nell'intervista rilasciata a Sky e andata in onda in giornata.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T22:26:00+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/4c/4cf82b4b2bf7773142f5d7befba74fa0-13969-oooz0000.jpeg",
+   "id": "abc541a6d24d",
+   "age_minutes": 261,
+   "also": [],
+   "score": 6.694
   },
   {
    "title": "Retroscena Rrahmani: c'è un motivo preciso dietro la richiesta di cessione",
@@ -268,23 +287,9 @@
    "published": "2026-12-26T21:00:00+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/ee/ee5cae571a39392fbceedd7bbf1b3e00-64198-oooz0000.jpeg",
    "id": "62c6117dad3b",
-   "age_minutes": 148,
+   "age_minutes": 347,
    "also": [],
-   "score": 7.428
-  },
-  {
-   "title": "Se il morale è a pezzi, non basterà il mercato",
-   "link": "https://www.fcinternews.it/editoriale/morale-pezzi-bastera-mercato-1026370",
-   "summary": "La tristezza si sposa alla poesia, non al calcio. Non a chi come l'Inter ha (dovrebbe avere) vento in poppa e nuovi traguardi in testa.",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T23:00:00+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/38/38f63b1c773d35415ba90f73a36aded0-56063-oooz0000.jpeg",
-   "id": "cfe5ea81a286",
-   "age_minutes": 28,
-   "also": [],
-   "score": 7.039
+   "score": 6.623
   },
   {
    "title": "Dall’Inter alla Juve: ha convinto Carnevali, affare da 10 milioni | CM",
@@ -296,140 +301,51 @@
    "published": "2026-12-26T12:37:06+00:00",
    "image": "",
    "id": "be14a61d4eb0",
-   "age_minutes": 651,
+   "age_minutes": 849,
    "also": [],
-   "score": 6.962
+   "score": 6.572
   },
   {
-   "title": "Ekhator, futuro alla Juve da scrivere: c’è l’ipotesi del prestito",
-   "link": "https://www.tuttojuve.com/calciomercato/ekhator-juve-scrivere-c-e-l-ipotesi-prestito-805806",
-   "summary": "La Juventus guarda al mercato di gennaio non soltanto per individuare possibili rinforzi, ma anche per valutare il futuro dei giovani presenti nella rosa di Luciano Spalletti.",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T20:00:00+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/6d/6d8f2577040babf3cdfed4ca0472f69f-18809-oooz0000.jpeg",
-   "id": "7240f3dfa75e",
-   "age_minutes": 208,
-   "also": [],
-   "score": 6.96
-  },
-  {
-   "title": "Pellegatti spera: “Rrahmani sarebbe la soluzione ideale, trattativa col Besiktas in stand-by”",
-   "link": "https://www.milannews.it/news/pellegatti-spera-rrahmani-soluzione-ideale-trattativa-besiktas-stand-by-640693",
-   "summary": "Nel suo canale YouTube, Carlo Pellegatti ha parlato del difensore del Napoli Rrahmani come possibile sostituto di Mario Gila. Queste le sue parole.",
+   "title": "Gli infortuni limitano (ancora) Zeroli: il punto sul suo prestito al Sudtirol",
+   "link": "https://www.milannews.it/news/milan-kevin-zeroli-prestito-sudtirol-serie-b-infortuni-minuti-2026-640733",
+   "summary": "Il report del prestito di Kevin Zeroli al Sudtirol in Serie B.",
    "source": "MilanNews",
    "source_weight": 0.8,
    "scope": "Milan",
-   "published": "2026-12-26T22:32:15+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/93/932abf3598e9f3479c4c7e1573e809f5-52098-oooz0000.jpeg",
-   "id": "be49c7682f63",
-   "age_minutes": 56,
+   "published": "2026-12-26T23:52:49+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/f8/f8f54fc0145886951ca5ee89762cde04-81315-oooz0000.jpeg",
+   "id": "5c65ab4b680e",
+   "age_minutes": 174,
    "also": [],
-   "score": 6.888
+   "score": 6.31
   },
   {
-   "title": "Lukaku già verso l'addio al Fenerbahce, ipotesi ritorno in Serie A: cambia anche agente",
-   "link": "https://www.tuttonapoli.net/notizie/romano-lukaku-addio-fenerbahce-ritorno-serie-a-nuovo-agente-665748",
-   "summary": "A pochi mesi dall'addio al Napoli, Romelu Lukaku potrebbe cambiare nuovamente squadra.",
+   "title": "Rivoluzione mercato su Radio Tutto Napoli, il palinsesto di oggi: si parte dalle 10",
+   "link": "https://www.tuttonapoli.net/radio-tn/radio-napoli-live-domenica-palinsesto-oggi-10-657429",
+   "summary": "Radio Tutto Napoli non si ferma mai e vi accompagna anche di domenica per raccontarvi del restyling sul mercato che sta per arrivare.",
    "source": "TuttoNapoli",
    "source_weight": 0.8,
    "scope": "Napoli",
-   "published": "2026-12-26T18:15:12+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/39/39dbc54c17163b3a11b6c30c5b47c964-47404-oooz0000.jpeg",
-   "id": "6a375f277581",
-   "age_minutes": 313,
+   "published": "2026-12-26T23:30:10+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/42/421094117ac3b8535d0a70a9b8be3e36-45223-306o390o1116o1200z0bc4.jpeg",
+   "id": "8edb7dcd9f22",
+   "age_minutes": 196,
    "also": [],
-   "score": 6.745
+   "score": 6.21
   },
   {
-   "title": "Salta lo scambio con Roma: ‘colpa’ dell’Inter | CM",
-   "link": "https://www.calciomercato.it/2026/12/26/salta-lo-scambio-con-roma-colpa-dellinter-cm/",
-   "summary": "L'articolo Salta lo scambio con Roma: ‘colpa’ dell’Inter | CM proviene da CalcioMercato.it .",
-   "source": "Calciomercato.it",
-   "source_weight": 1.2,
-   "scope": "generalista",
-   "published": "2026-12-26T21:22:18+00:00",
-   "image": "",
-   "id": "2378273adc70",
-   "age_minutes": 126,
-   "also": [],
-   "score": 6.734
-  },
-  {
-   "title": "Napoli grande manovre. Da Lucca a Rrahmani, da Politano a Lang quante operazioni possibili",
-   "link": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/napoli-manovre-lucca-rrahmani-politano-lang-operazioni-possibili-2307307",
-   "summary": "Napoli attivissimo sul mercato.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T22:41:38+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/26/26c2914dcbc4f2ba4a4cc321b213865b-51965-oooz0000.jpeg",
-   "id": "15c09a86e0fa",
-   "age_minutes": 46,
-   "also": [],
-   "score": 6.489
-  },
-  {
-   "title": "Varela-Inter? Marotta spegne i rumor: \"Non è interessante per noi al momento\"",
-   "link": "https://www.tuttonapoli.net/serie-a/varela-inter-marotta-spegne-rumor-non-interessante-momento-665799",
-   "summary": "Tra gli attaccanti accostati al Napoli in vista delle prossime sessioni di calciomercato c'è anche Gustavo Varela, protagonista con la maglia del Monza e finito nel mirino di diversi club di Serie A.",
-   "source": "TuttoNapoli",
+   "title": "Se il morale è a pezzi, non basterà il mercato",
+   "link": "https://www.fcinternews.it/editoriale/morale-pezzi-bastera-mercato-1026370",
+   "summary": "La tristezza si sposa alla poesia, non al calcio. Non a chi come l'Inter ha (dovrebbe avere) vento in poppa e nuovi traguardi in testa.",
+   "source": "FcInterNews",
    "source_weight": 0.8,
-   "scope": "Napoli",
-   "published": "2026-12-26T22:30:32+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/57/57dfd1358dd68f2bcb9023c92e7f3f3b-36377-oooz0000.jpeg",
-   "id": "b41ed707d986",
-   "age_minutes": 57,
+   "scope": "Inter",
+   "published": "2026-12-26T23:00:00+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/38/38f63b1c773d35415ba90f73a36aded0-56063-oooz0000.jpeg",
+   "id": "cfe5ea81a286",
+   "age_minutes": 227,
    "also": [],
-   "score": 6.479
-  },
-  {
-   "title": "Fabrizio Romano: \"Ait-Nouri è stato proposto a Juventus e Milan\"",
-   "link": "https://www.milannews.it/calciomercato-milan/fabrizio-romano-ait-nouri-proposto-juventus-milan-640792",
-   "summary": "Manca davvero poco all'apertura ufficiale del calciomercato invernale, ma agenti e procuratori si stanno già muovendo da tempo per piazzare i propri assistiti.",
-   "source": "MilanNews",
-   "source_weight": 0.8,
-   "scope": "Milan",
-   "published": "2026-12-26T19:35:53+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/df/dfdc9bf2bff835c56e8f768b34b48f1b-73464-oooz0000.jpeg",
-   "id": "75fe83cad608",
-   "age_minutes": 232,
-   "also": [],
-   "score": 6.459
-  },
-  {
-   "title": "Non solo Como, un’altra big italiana si muove per Zirkzee",
-   "link": "https://www.calciomercato.it/2026/12/26/non-solo-como-unaltra-big-italiana-si-muove-per-zirkzee/",
-   "summary": "L'articolo Non solo Como, un’altra big italiana si muove per Zirkzee proviene da CalcioMercato.it .",
-   "source": "Calciomercato.it",
-   "source_weight": 1.2,
-   "scope": "generalista",
-   "published": "2026-12-26T20:00:44+00:00",
-   "image": "",
-   "id": "3367389454e0",
-   "age_minutes": 207,
-   "also": [],
-   "score": 6.364
-  },
-  {
-   "title": "Noa Lang, torna di moda la pista Ajax: il Napoli fissa una condizione",
-   "link": "https://www.tuttonapoli.net/calciomercato-napoli/noa-lang-torna-moda-pista-ajax-napoli-fissa-condizione-665797",
-   "summary": "Torna di moda la pista Ajax per Noa Lang. Il club di Amsterdam, già accostato all'esterno offensivo olandese durante la scorsa estate, potrebbe provare a riportarlo in Eredivisie nella sessione invernale di…",
-   "source": "TuttoNapoli",
-   "source_weight": 0.8,
-   "scope": "Napoli",
-   "published": "2026-12-26T19:44:00+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/4e/4e392d8ba0e76c918849f0b9abec565b-14296-oooz0000.jpeg",
-   "id": "7b785d23b82b",
-   "age_minutes": 224,
-   "also": [
-    {
-     "source": "Calciomercato.it",
-     "link": "https://www.calciomercato.it/2026/12/26/inter-caccia-al-difensore-torna-di-moda-una-pista-in-serie-a-cm/"
-    }
-   ],
-   "score": 6.293
+   "score": 6.082
   },
   {
    "title": "Niente United per Jashari, il Milan blocca la cessione",
@@ -441,294 +357,23 @@
    "published": "2026-12-26T06:04:40+00:00",
    "image": "",
    "id": "1eda8f21b73e",
-   "age_minutes": 1043,
+   "age_minutes": 1242,
    "also": [],
-   "score": 6.286
+   "score": 6.065
   },
   {
-   "title": "Rao torna al Napoli a gennaio: decisione già comunicata agli agenti",
-   "link": "https://www.tuttonapoli.net/calciomercato-napoli/rao-torna-napoli-gennaio-decisione-comunicata-agenti-665798",
-   "summary": "Il Napoli ha deciso di riportare alla base Emanuele Rao già nella sessione invernale di calciomercato.",
-   "source": "TuttoNapoli",
-   "source_weight": 0.8,
-   "scope": "Napoli",
-   "published": "2026-12-26T21:45:05+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/15/15647d72b1d035d570ceda5e83880d79-14849-1084o0o2000o915z0f9f.jpeg",
-   "id": "896a4879f872",
-   "age_minutes": 103,
-   "also": [],
-   "score": 6.245
-  },
-  {
-   "title": "Nkunku-Lipsia: il matrimonio bis fa felici tutti, anche il Milan che sogna il riscatto",
-   "link": "https://www.milannews.it/news/nkunku-lipsia-matrimonio-bis-felici-tutti-milan-sogna-riscatto-640730",
-   "summary": "Il matrimonio-bis tra Christopher Nkunku e il Lipsia per il momento fa felici tutti, anche il terzo incomodo, ruolo che in questo caso è interpretato dal Milan.",
+   "title": "Pellegatti spera: “Rrahmani sarebbe la soluzione ideale, trattativa col Besiktas in stand-by”",
+   "link": "https://www.milannews.it/news/pellegatti-spera-rrahmani-soluzione-ideale-trattativa-besiktas-stand-by-640693",
+   "summary": "Nel suo canale YouTube, Carlo Pellegatti ha parlato del difensore del Napoli Rrahmani come possibile sostituto di Mario Gila. Queste le sue parole.",
    "source": "MilanNews",
    "source_weight": 0.8,
    "scope": "Milan",
-   "published": "2026-12-26T19:52:14+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/3b/3bff9cd5d577dc800654b4c42fa77fc8-95494-oooz0000.jpeg",
-   "id": "e4c320334b63",
-   "age_minutes": 216,
+   "published": "2026-12-26T22:32:15+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/93/932abf3598e9f3479c4c7e1573e809f5-52098-oooz0000.jpeg",
+   "id": "be49c7682f63",
+   "age_minutes": 254,
    "also": [],
-   "score": 6.127
-  },
-  {
-   "title": "Lione, alla ricerca di gol dopo il ko di Openda: nel mirino un bomber spagnolo",
-   "link": "https://www.tuttojuve.com/calciomercato/lione-ricerca-gol-ko-openda-mirino-bomber-spagnolo-805816",
-   "summary": "La lunga assenza di Loïs Openda costringe il Lione a intervenire sul mercato invernale.",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T22:30:54+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/2b/2b4efa3d08f04bb21c3be1de28f1d8f3-29720-oooz0000.jpeg",
-   "id": "03177c3f68d0",
-   "age_minutes": 57,
-   "also": [],
-   "score": 6.081
-  }
- ],
- "raw": [
-  {
-   "title": "Juve, chieste informazioni per Dorgu, Pochettino non dice no",
-   "link": "https://www.tuttojuve.com/calciomercato/juve-chieste-informazioni-dorgu-pochettino-805749",
-   "summary": "La Juventus continua a monitorare il mercato degli esterni e tra i profili da seguire con particolare attenzione spunta quello di Patrick Dorgu, giocatore che conosce già il campionato italiano grazie alla sua…",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T23:15:09+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/fb/fb7af679d67af034c9bec5ba00dfde1c-05998-oooz0000.jpeg",
-   "id": "11654f8ba6fa",
-   "age_minutes": 13,
-   "also": [],
-   "score": 5.924
-  },
-  {
-   "title": "Alajbegovic: vice Yildiz o qualcosa di più? Le prospettive del talento bianconero",
-   "link": "https://www.tuttojuve.com/approfondimenti/alajbegovic-vice-yildiz-piu-prospettive-talento-bianconero-805748",
-   "summary": "Il ritorno di Kenan Yildiz rappresenta una delle notizie più importanti per la Juventus in vista del 2027, ma apre anche un interrogativo interessante: quale sarà il futuro di Kerim Alajbegovic? Il giovane talento bosniaco ha avuto la p ...",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T23:05:27+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/e4/e4a87a9e98f4b37485765c0dd72f25ab-88032-oooz0000.jpeg",
-   "id": "aaa0bb81be6a"
-  },
-  {
-   "title": "Douglas Luiz spegni Tik Tok. E lei Santita' Elkann si faccia vedere",
-   "link": "https://www.tuttojuve.com/firme-bianconere/santita-elkann-serve-miracolo-letterina-babbo-natale-805788",
-   "summary": "Lo so sono in ritardo e le letterine sono già tutte arrivate. Il 25 è passato, le renne sono a riposo e tu Babbo Natale starai finalmente con i piedi sul divano.",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T23:01:10+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/32/32dad724f2d5d627188bb5e92775015c-06564-oooz0000.jpeg",
-   "id": "48a9cb396b0e"
-  },
-  {
-   "title": "João Mário e la Fiorentina: possibile riscatto per gennaio?",
-   "link": "https://www.tuttojuve.com/calciomercato/joao-mario-pista-fiorentina-possibile-soluzione-gennaio-805740",
-   "summary": "Il futuro di João Mário rappresenta uno dei temi da monitorare in casa Juventus in vista della riapertura del calciomercato, il laterale portoghese potrebbe essere coinvolto in alcune operazioni in uscita, con la…",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T23:00:54+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/7f/7f98c68ffe74a058cbbd07b7989c19f1-39011-oooz0000.jpeg",
-   "id": "52a106bd4fd9",
-   "age_minutes": 27,
-   "also": [],
-   "score": 8.644
-  },
-  {
-   "title": "Bernasconi vuole i bianconeri a tutti i costi ma l'Atalanta spara alto",
-   "link": "https://www.tuttojuve.com/tastiera-velenosa/bernasconi-vuole-bianconeri-costi-atalanta-spara-alto-805633",
-   "summary": "La volontà del giocatore, nel mercato di oggi, conta quasi quanto i soldi, quella di Lorenzo Bernasconi è chiara: il laterale sinistro dell'Atalanta vuole la Juventus, la vuole a tutti i costi e la vorrebbe già a…",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T22:55:18+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/e8/e8de124c88dfd26a7b615e31a5a8b249-55380-373o337o1396o1360z0d8a.jpeg",
-   "id": "a010d9dc03e4",
-   "age_minutes": 33,
-   "also": [],
-   "score": 5.813
-  },
-  {
-   "title": "Sabatini: \"Zhegrova nella Fiorentina avrebbe un senso\"",
-   "link": "https://www.tuttojuve.com/altre-notizie/sabatini-zhegrova-fiorentina-senso-805818",
-   "summary": "Un rinforzo per la Fiorentina potrebbe arrivare dalla Juventus.",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T22:45:06+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/8a/8a57cb49fe06f428d00b12bc39be6b7c-29154-oooz0000.jpeg",
-   "id": "fbefc7463c1c"
-  },
-  {
-   "title": "Calciomercato Juventus h24 - Il City apre al prestito di Aït-Nouri. Yildiz, due di picche, Bernasconi vuole la Juve! Fissato il prezzo per Zhegrova. Sondaggio per Leoni. Anche lo Sporting su Gatti",
-   "link": "https://www.tuttojuve.com/calciomercato/calciomercato-juventus-h24-fissato-il-prezzo-per-zhegrova-sondaggio-per-leoni-stop-emerson-805737",
-   "summary": "23:30 - Lione, alla ricerca di gol dopo il ko di Openda: nel mirino un bomber spagnolo - (Leggi qui) 23:00 - Ramsey, dal flop alla Juve al brillante avvio di carriera in panchina: ora è nel mirino del.",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T22:40:00+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/c9/c9388de703f04b014dd7c3cbe26c324d-51108-oooz0000.jpeg",
-   "id": "6b32d750bceb",
-   "age_minutes": 48,
-   "also": [],
-   "score": 11.93
-  },
-  {
-   "title": "Lione, alla ricerca di gol dopo il ko di Openda: nel mirino un bomber spagnolo",
-   "link": "https://www.tuttojuve.com/calciomercato/lione-ricerca-gol-ko-openda-mirino-bomber-spagnolo-805816",
-   "summary": "La lunga assenza di Loïs Openda costringe il Lione a intervenire sul mercato invernale.",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T22:30:54+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/2b/2b4efa3d08f04bb21c3be1de28f1d8f3-29720-oooz0000.jpeg",
-   "id": "03177c3f68d0",
-   "age_minutes": 57,
-   "also": [],
-   "score": 6.081
-  },
-  {
-   "title": "Donnarumma, dicembre da dimenticare: altro erroraccio contro il Newcastle, ma poi si riscatta",
-   "link": "https://www.tuttojuve.com/altre-notizie/donnarumma-dicembre-dimenticare-erroraccio-newcastle-riscatta-805817",
-   "summary": "Prosegue il momento complicato di Gianluigi Donnarumma in Premier League. Dopo gli errori commessi contro Arsenal e Hull City, il portiere del Manchester City si è reso protagonista di un'altra disattenzione nella sfida contro il Newcastle.",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T22:15:17+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/cf/cfa34d604887121cdfff4b023cbe1280-21624-oooz0000.jpeg",
-   "id": "9648e6e0c503"
-  },
-  {
-   "title": "Ramsey, dal flop alla Juve al brillante avvio di carriera in panchina: ora è nel mirino del Bristol City",
-   "link": "https://www.tuttojuve.com/calciomercato/ramsey-flop-juve-brillante-avvio-carriera-panchina-mirino-bristol-city-805815",
-   "summary": "La nuova vita calcistica di Aaron Ramsey sta regalando le prime soddisfazioni all'ex centrocampista della Juventus.",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T22:00:09+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/5e/5e4264a789c5ecbbfccd20fe4c034e82-90509-oooz0000.jpeg",
-   "id": "e784774a8691"
-  },
-  {
-   "title": "Udogie verso la permanenza al Tottenham: \"Cerco di ripagare la fiducia. Voglio fare bene qui e tornare in Nazionale\"",
-   "link": "https://www.tuttojuve.com/altre-notizie/udogie-permanenza-tottenham-cerco-ripagare-fiducia-voglio-tornare-nazionale-805814",
-   "summary": "La Juventus potrebbe dover orientare altrove la propria ricerca di un rinforzo sulla corsia mancina.",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T21:45:16+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/cf/cf60407f977292c2f1bcc46dbbcbacaf-29634-oooz0000.jpeg",
-   "id": "94f47e85928e"
-  },
-  {
-   "title": "Dybala saluta il 2026: \"Avrei voluto dare di più. Continuerò a lavorare per dare il massimo\"",
-   "link": "https://www.tuttojuve.com/altre-notizie/dybala-saluta-2026-avrei-voluto-dare-piu-continuero-lavorare-dare-massimo-805813",
-   "summary": "La qualificazione in Champions League come momento da ricordare, un rendimento personale al di sotto delle aspettative e il desiderio di voltare pagina.",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T21:30:44+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/65/65a11e59238a723799f7f4549567b947-39757-oooz0000.jpeg",
-   "id": "159280d95a3a"
-  },
-  {
-   "title": "Juventus, manca un re degli assist: nessun bianconero nelle prime 28 posizioni, Zhegrova e Conceiçao chiudono la Top 30",
-   "link": "https://www.tuttojuve.com/altre-notizie/juventus-manca-re-assist-bianconero-prime-28-posizioni-zhegrova-conceicao-chiudono-top-30-805812",
-   "summary": "Nessun giocatore della Juventus figura nelle prime 28 posizioni della classifica degli assist della Serie A 2026/27.",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T21:15:02+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/69/6950c3571f809c074343a941b605fb25-25784-oooz0000.jpeg",
-   "id": "8b11fd574748"
-  },
-  {
-   "title": "ARTICOLO QUINTO - Spalletti sorriso Champions: la squadra sta con lui",
-   "link": "https://www.tuttojuve.com/articolo-quinto/articolo-spalletti-sorriso-champions-squadra-805755",
-   "summary": "Il blitz dell'Olimpico contro la Roima ha restituito consapevolezza alla Juve, per quanto riguarda l'obiettivo Champions.",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T21:01:00+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/ae/ae144c8821c5ad7f31b2160cfd8ca062-97795-oooz0000.jpeg",
-   "id": "7ec735915d81",
-   "age_minutes": 147,
-   "also": [],
-   "score": 4.833
-  },
-  {
-   "title": "Simone Inzaghi operato d'urgenza di appendicite: il comunicato dell'Al Hilal",
-   "link": "https://www.tuttojuve.com/altre-notizie/simone-inzaghi-operato-urgenza-appendicite-comunicato-hilal-805811",
-   "summary": "Santo Stefano in ospedale per Simone Inzaghi. L'allenatore dell'Al Hilal è stato sottoposto a un intervento chirurgico d'urgenza per appendicite.",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T21:00:22+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/05/0508947d6683b8df76dceadda8e2848b-11531-oooz0000.jpeg",
-   "id": "72ca1e827776"
-  },
-  {
-   "title": "Chiesa, 8 minuti in campo oggi e appena 11 in stagione: addio al Liverpool sempre più vicino",
-   "link": "https://www.tuttojuve.com/calciomercato/chiesa-8-minuti-campo-appena-11-stagione-addio-liverpool-805810",
-   "summary": "Gli otto minuti disputati nel Boxing Day contro l'Hull City difficilmente cambieranno il futuro di Federico Chiesa.",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T20:45:37+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/48/48c4e04ef245df30cfd05f8f4652b980-94309-oooz0000.jpeg",
-   "id": "a0c5c18d7f4b"
-  },
-  {
-   "title": "Serie A e Champions, i verdetti del supercomputer Opta: Inter campione d'Italia, Juventus sesta. Barça campione d'Europa",
-   "link": "https://www.tuttojuve.com/altre-notizie/serie-champions-verdetti-supercomputer-opta-inter-campione-italia-juventus-sesta-barca-campione-euro-805809",
-   "summary": "Diecimila simulazioni per anticipare i possibili verdetti della stagione 2026/27.",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T20:30:26+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/f0/f0fcb5a8790c1a3e848397cd8d7e4ebf-37204-oooz0000.jpeg",
-   "id": "9f87ae1aac4f"
-  },
-  {
-   "title": "Carnevali, Massara e il \"gioco delle coppie\" in attacco: a rischiare il posto sono in tre...",
-   "link": "https://www.tuttojuve.com/firme-bianconere/carnevali-massara-gioco-coppie-attacco-rischiare-tre-805711",
-   "summary": "La bellissima vittoria contro la Roma ha permesso alla Juventus di chiudere l’anno nel migliore dei modi: una vittoria convincente, uno spirito di gruppo ritrovato, il Frosinone agganciato in classifica e un invitante meno sei punti dalla zona ...",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T20:23:18+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/a7/a7197aab23d5188dc1ee6ebdffdac7cb-48242-oooz0000.jpeg",
-   "id": "9716bbfee659"
-  },
-  {
-   "title": "Ravanelli analizza il 2026 della Juve: “Contro la Roma abbiamo cambiato marcia”",
-   "link": "https://www.tuttojuve.com/altre-notizie/ravanelli-analizza-2026-juve-contro-roma-cambiato-marcia-805808",
-   "summary": "Il 2026 della Juventus è stato caratterizzato da risultati altalenanti e da una continuità di rendimento che la formazione bianconera ha faticato a trovare.",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T20:15:00+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/7d/7d0c26e7d0299787027436695577275b-68504-oooz0000.jpeg",
-   "id": "35ebed07d03b"
-  },
-  {
-   "title": "Ekhator, futuro alla Juve da scrivere: c’è l’ipotesi del prestito",
-   "link": "https://www.tuttojuve.com/calciomercato/ekhator-juve-scrivere-c-e-l-ipotesi-prestito-805806",
-   "summary": "La Juventus guarda al mercato di gennaio non soltanto per individuare possibili rinforzi, ma anche per valutare il futuro dei giovani presenti nella rosa di Luciano Spalletti.",
-   "source": "TuttoJuve",
-   "source_weight": 0.8,
-   "scope": "Juventus",
-   "published": "2026-12-26T20:00:00+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/6d/6d8f2577040babf3cdfed4ca0472f69f-18809-oooz0000.jpeg",
-   "id": "7240f3dfa75e",
-   "age_minutes": 208,
-   "also": [],
-   "score": 6.96
+   "score": 5.968
   },
   {
    "title": "Salta lo scambio con Roma: ‘colpa’ dell’Inter | CM",
@@ -740,9 +385,23 @@
    "published": "2026-12-26T21:22:18+00:00",
    "image": "",
    "id": "2378273adc70",
-   "age_minutes": 126,
+   "age_minutes": 324,
    "also": [],
-   "score": 6.734
+   "score": 5.902
+  },
+  {
+   "title": "Fabrizio Romano: \"Ait-Nouri è stato proposto a Juventus e Milan\"",
+   "link": "https://www.milannews.it/calciomercato-milan/fabrizio-romano-ait-nouri-proposto-juventus-milan-640792",
+   "summary": "Manca davvero poco all'apertura ufficiale del calciomercato invernale, ma agenti e procuratori si stanno già muovendo da tempo per piazzare i propri assistiti.",
+   "source": "MilanNews",
+   "source_weight": 0.8,
+   "scope": "Milan",
+   "published": "2026-12-26T19:35:53+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/df/dfdc9bf2bff835c56e8f768b34b48f1b-73464-oooz0000.jpeg",
+   "id": "75fe83cad608",
+   "age_minutes": 431,
+   "also": [],
+   "score": 5.746
   },
   {
    "title": "Non solo Como, un’altra big italiana si muove per Zirkzee",
@@ -754,9 +413,114 @@
    "published": "2026-12-26T20:00:44+00:00",
    "image": "",
    "id": "3367389454e0",
-   "age_minutes": 207,
+   "age_minutes": 406,
    "also": [],
-   "score": 6.364
+   "score": 5.624
+  },
+  {
+   "title": "Noa Lang, torna di moda la pista Ajax: il Napoli fissa una condizione",
+   "link": "https://www.tuttonapoli.net/calciomercato-napoli/noa-lang-torna-moda-pista-ajax-napoli-fissa-condizione-665797",
+   "summary": "Torna di moda la pista Ajax per Noa Lang. Il club di Amsterdam, già accostato all'esterno offensivo olandese durante la scorsa estate, potrebbe provare a riportarlo in Eredivisie nella sessione invernale di…",
+   "source": "TuttoNapoli",
+   "source_weight": 0.8,
+   "scope": "Napoli",
+   "published": "2026-12-26T19:44:00+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/4e/4e392d8ba0e76c918849f0b9abec565b-14296-oooz0000.jpeg",
+   "id": "7b785d23b82b",
+   "age_minutes": 423,
+   "also": [
+    {
+     "source": "Calciomercato.it",
+     "link": "https://www.calciomercato.it/2026/12/26/inter-caccia-al-difensore-torna-di-moda-una-pista-in-serie-a-cm/"
+    }
+   ],
+   "score": 5.571
+  },
+  {
+   "title": "Varela-Inter? Marotta spegne i rumor: \"Non è interessante per noi al momento\"",
+   "link": "https://www.tuttonapoli.net/serie-a/varela-inter-marotta-spegne-rumor-non-interessante-momento-665799",
+   "summary": "Tra gli attaccanti accostati al Napoli in vista delle prossime sessioni di calciomercato c'è anche Gustavo Varela, protagonista con la maglia del Monza e finito nel mirino di diversi club di Serie A.",
+   "source": "TuttoNapoli",
+   "source_weight": 0.8,
+   "scope": "Napoli",
+   "published": "2026-12-26T22:30:32+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/57/57dfd1358dd68f2bcb9023c92e7f3f3b-36377-oooz0000.jpeg",
+   "id": "b41ed707d986",
+   "age_minutes": 256,
+   "also": [],
+   "score": 5.562
+  },
+  {
+   "title": "Napoli grande manovre. Da Lucca a Rrahmani, da Politano a Lang quante operazioni possibili",
+   "link": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/napoli-manovre-lucca-rrahmani-politano-lang-operazioni-possibili-2307307",
+   "summary": "Napoli attivissimo sul mercato.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T22:41:38+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/26/26c2914dcbc4f2ba4a4cc321b213865b-51965-oooz0000.jpeg",
+   "id": "15c09a86e0fa",
+   "age_minutes": 245,
+   "also": [],
+   "score": 5.556
+  },
+  {
+   "title": "Nkunku-Lipsia: il matrimonio bis fa felici tutti, anche il Milan che sogna il riscatto",
+   "link": "https://www.milannews.it/news/nkunku-lipsia-matrimonio-bis-felici-tutti-milan-sogna-riscatto-640730",
+   "summary": "Il matrimonio-bis tra Christopher Nkunku e il Lipsia per il momento fa felici tutti, anche il terzo incomodo, ruolo che in questo caso è interpretato dal Milan.",
+   "source": "MilanNews",
+   "source_weight": 0.8,
+   "scope": "Milan",
+   "published": "2026-12-26T19:52:14+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/3b/3bff9cd5d577dc800654b4c42fa77fc8-95494-oooz0000.jpeg",
+   "id": "e4c320334b63",
+   "age_minutes": 414,
+   "also": [],
+   "score": 5.397
+  },
+  {
+   "title": "Rao torna al Napoli a gennaio: decisione già comunicata agli agenti",
+   "link": "https://www.tuttonapoli.net/calciomercato-napoli/rao-torna-napoli-gennaio-decisione-comunicata-agenti-665798",
+   "summary": "Il Napoli ha deciso di riportare alla base Emanuele Rao già nella sessione invernale di calciomercato.",
+   "source": "TuttoNapoli",
+   "source_weight": 0.8,
+   "scope": "Napoli",
+   "published": "2026-12-26T21:45:05+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/15/15647d72b1d035d570ceda5e83880d79-14849-1084o0o2000o915z0f9f.jpeg",
+   "id": "896a4879f872",
+   "age_minutes": 302,
+   "also": [],
+   "score": 5.386
+  }
+ ],
+ "raw": [
+  {
+   "title": "Salta lo scambio con Roma: ‘colpa’ dell’Inter | CM",
+   "link": "https://www.calciomercato.it/2026/12/26/salta-lo-scambio-con-roma-colpa-dellinter-cm/",
+   "summary": "L'articolo Salta lo scambio con Roma: ‘colpa’ dell’Inter | CM proviene da CalcioMercato.it .",
+   "source": "Calciomercato.it",
+   "source_weight": 1.2,
+   "scope": "generalista",
+   "published": "2026-12-26T21:22:18+00:00",
+   "image": "",
+   "id": "2378273adc70",
+   "age_minutes": 324,
+   "also": [],
+   "score": 5.902
+  },
+  {
+   "title": "Non solo Como, un’altra big italiana si muove per Zirkzee",
+   "link": "https://www.calciomercato.it/2026/12/26/non-solo-como-unaltra-big-italiana-si-muove-per-zirkzee/",
+   "summary": "L'articolo Non solo Como, un’altra big italiana si muove per Zirkzee proviene da CalcioMercato.it .",
+   "source": "Calciomercato.it",
+   "source_weight": 1.2,
+   "scope": "generalista",
+   "published": "2026-12-26T20:00:44+00:00",
+   "image": "",
+   "id": "3367389454e0",
+   "age_minutes": 406,
+   "also": [],
+   "score": 5.624
   },
   {
    "title": "Juventus, la priorità di Spalletti e triplo addio a gennaio | CM",
@@ -768,9 +532,9 @@
    "published": "2026-12-26T18:17:18+00:00",
    "image": "",
    "id": "44e8f7ec2950",
-   "age_minutes": 311,
+   "age_minutes": 509,
    "also": [],
-   "score": 7.952
+   "score": 7.316
   },
   {
    "title": "Infortunio Thuram, cambiano i tempi di recupero: colpo di scena Juve",
@@ -782,9 +546,9 @@
    "published": "2026-12-26T16:26:35+00:00",
    "image": "",
    "id": "c80c61e3981e",
-   "age_minutes": 421,
+   "age_minutes": 620,
    "also": [],
-   "score": 7.575
+   "score": 7.033
   },
   {
    "title": "Rinnovo Calhanoglu, c’è l’annuncio in diretta: svolta Inter",
@@ -807,9 +571,9 @@
    "published": "2026-12-26T12:37:06+00:00",
    "image": "",
    "id": "be14a61d4eb0",
-   "age_minutes": 651,
+   "age_minutes": 849,
    "also": [],
-   "score": 6.962
+   "score": 6.572
   },
   {
    "title": "Lecce, altra frenata per la panchina: Paulo Sousa non è convinto CM",
@@ -821,9 +585,9 @@
    "published": "2026-12-26T10:45:53+00:00",
    "image": "",
    "id": "4e1ecfd391fc",
-   "age_minutes": 762,
+   "age_minutes": 961,
    "also": [],
-   "score": 4.73
+   "score": 4.398
   },
   {
    "title": "Inter, caccia al difensore: torna di moda una pista in Serie A | CM",
@@ -836,9 +600,9 @@
    "image": "",
    "id": "595a16ad54a6",
    "_kw": 1.6,
-   "_fresh": 0.31320840723240345,
+   "_fresh": 0.2350939296884808,
    "_fp": "inter caccia difensore torna moda pista serie",
-   "age_minutes": 803
+   "age_minutes": 1002
   },
   {
    "title": "Inter, doppia opzione per la difesa in vista di gennaio",
@@ -850,9 +614,9 @@
    "published": "2026-12-26T07:48:18+00:00",
    "image": "",
    "id": "b922b97cdca2",
-   "age_minutes": 940,
+   "age_minutes": 1138,
    "also": [],
-   "score": 5.429
+   "score": 5.172
   },
   {
    "title": "Niente United per Jashari, il Milan blocca la cessione",
@@ -864,9 +628,9 @@
    "published": "2026-12-26T06:04:40+00:00",
    "image": "",
    "id": "1eda8f21b73e",
-   "age_minutes": 1043,
+   "age_minutes": 1242,
    "also": [],
-   "score": 6.286
+   "score": 6.065
   },
   {
    "title": "Juve, in rialzo le quotazioni di Bernasconi per la fascia sinistra: la situazione",
@@ -878,9 +642,9 @@
    "published": "2026-12-25T21:13:43+00:00",
    "image": "",
    "id": "ed720e160c36",
-   "age_minutes": 1574,
+   "age_minutes": 1773,
    "also": [],
-   "score": 3.812
+   "score": 3.709
   },
   {
    "title": "Pericolo Premier (e Ausilio) per Thuram: la risposta dell’Inter | CM",
@@ -892,9 +656,9 @@
    "published": "2026-12-25T19:19:30+00:00",
    "image": "",
    "id": "df283079339e",
-   "age_minutes": 1688,
+   "age_minutes": 1887,
    "also": [],
-   "score": 3.749
+   "score": 3.662
   },
   {
    "title": "Monza, la rivincita di Juric e Varela come ‘regalo’ di Natale | CM",
@@ -906,9 +670,9 @@
    "published": "2026-12-25T18:03:04+00:00",
    "image": "",
    "id": "a5aad4237747",
-   "age_minutes": 1765,
+   "age_minutes": 1964,
    "also": [],
-   "score": 3.713
+   "score": 3.635
   },
   {
    "title": "Conferme in arrivo: Raimondo verso il ritorno a Bologna",
@@ -920,9 +684,9 @@
    "published": "2026-12-25T16:13:13+00:00",
    "image": "",
    "id": "187e828aadc3",
-   "age_minutes": 1875,
+   "age_minutes": 2073,
    "also": [],
-   "score": 3.667
+   "score": 3.6
   },
   {
    "title": "Inter, doppio colpo in casa Lazio: servono (almeno) 80 milioni | CM",
@@ -1107,6 +871,31 @@
    "id": "7337e1021e05"
   },
   {
+   "title": "Napoli ai playoff Champions? Le probabilità in base ai punti: gli scenari",
+   "link": "https://www.tuttonapoli.net/notizie/napoli-playoff-champions-probabilita-opta-base-punti-scenari-664328",
+   "summary": "Il Napoli conosce ora i numeri della corsa ai playoff di Champions League: con 11 punti la qualificazione tra le prime 24 sarebbe praticamente certa, mentre sotto quota 9 le speranze si ridurrebbero a quasi zero.",
+   "source": "TuttoNapoli",
+   "source_weight": 0.8,
+   "scope": "Napoli",
+   "published": "2026-12-27T00:00:00+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/e5/e57be5ff8f0b527ebadf49321bb58aff-72541-oooz0000.jpeg",
+   "id": "f13d4486d683"
+  },
+  {
+   "title": "Rivoluzione mercato su Radio Tutto Napoli, il palinsesto di oggi: si parte dalle 10",
+   "link": "https://www.tuttonapoli.net/radio-tn/radio-napoli-live-domenica-palinsesto-oggi-10-657429",
+   "summary": "Radio Tutto Napoli non si ferma mai e vi accompagna anche di domenica per raccontarvi del restyling sul mercato che sta per arrivare.",
+   "source": "TuttoNapoli",
+   "source_weight": 0.8,
+   "scope": "Napoli",
+   "published": "2026-12-26T23:30:10+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/42/421094117ac3b8535d0a70a9b8be3e36-45223-306o390o1116o1200z0bc4.jpeg",
+   "id": "8edb7dcd9f22",
+   "age_minutes": 196,
+   "also": [],
+   "score": 6.21
+  },
+  {
    "title": "Basterà il mercato ad aiutare Allegri a rilanciare la squadra? Vota il nostro sondaggio",
    "link": "https://www.tuttonapoli.net/brevi/bastera-mercato-aiutare-allegri-rilanciare-squadra-vota-sondaggio-665730",
    "summary": "Il mercato di gennaio può rappresentare un'occasione importante per cambiare passo e provare a rilanciare il Napoli.",
@@ -1116,9 +905,9 @@
    "published": "2026-12-26T23:00:22+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/13/13122e69368c8129bea365edd7a500e0-20943-oooz0000.jpeg",
    "id": "9b3fbc1ce530",
-   "age_minutes": 28,
+   "age_minutes": 226,
    "also": [],
-   "score": 8.041
+   "score": 7.083
   },
   {
    "title": "C'è un problema Hojlund? Marolda: \"Fa quello che può! Viene assistito poco...\"",
@@ -1141,9 +930,9 @@
    "published": "2026-12-26T22:30:32+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/57/57dfd1358dd68f2bcb9023c92e7f3f3b-36377-oooz0000.jpeg",
    "id": "b41ed707d986",
-   "age_minutes": 57,
+   "age_minutes": 256,
    "also": [],
-   "score": 6.479
+   "score": 5.562
   },
   {
    "title": "Premier League, tutti i risultati delle partite del Boxing Day",
@@ -1177,9 +966,9 @@
    "published": "2026-12-26T21:45:05+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/15/15647d72b1d035d570ceda5e83880d79-14849-1084o0o2000o915z0f9f.jpeg",
    "id": "896a4879f872",
-   "age_minutes": 103,
+   "age_minutes": 302,
    "also": [],
-   "score": 6.245
+   "score": 5.386
   },
   {
    "title": "Auriemma: \"Il Napoli salva la stagione se arriva agli ottavi di Champions\"",
@@ -1213,9 +1002,9 @@
    "published": "2026-12-26T21:00:00+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/ee/ee5cae571a39392fbceedd7bbf1b3e00-64198-oooz0000.jpeg",
    "id": "62c6117dad3b",
-   "age_minutes": 148,
+   "age_minutes": 347,
    "also": [],
-   "score": 7.428
+   "score": 6.623
   },
   {
    "title": "\"Napoletani\" in prestito: il punto su Prisco, Esposito, Garofalo, Ferrante, Rodrigues",
@@ -1227,14 +1016,14 @@
    "published": "2026-12-26T20:45:00+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/49/49677b4951a4bc4d17a07bc303a17bdd-83446-oooz0000.jpeg",
    "id": "d0c7dc61c3e6",
-   "age_minutes": 163,
+   "age_minutes": 362,
    "also": [
     {
      "source": "TuttoNapoli",
      "link": "https://www.tuttonapoli.net/notizie/napoletani-prestito-punto-ambrosino-rao-obaretin-665786"
     }
    ],
-   "score": 7.759
+   "score": 6.971
   },
   {
    "title": "De Bruyne vuole partire subito, ma c'è distanza tra Napoli e Psv: i dettagli",
@@ -1246,9 +1035,9 @@
    "published": "2026-12-26T20:30:48+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/09/095f295d87641b1e9a45f1a133b4b3dd-35766-oooz0000.jpeg",
    "id": "fa751bf039bf",
-   "age_minutes": 177,
+   "age_minutes": 376,
    "also": [],
-   "score": 4.695
+   "score": 3.923
   },
   {
    "title": "Parma-Napoli, probabili formazioni: tanti dubbi per Allegri alla prima del 2027",
@@ -1272,9 +1061,9 @@
    "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/40/4052a13e952d8611bfc5f15d5948303a-89487-oooz0000.jpeg",
    "id": "c58736eaa78f",
    "_kw": 2.0,
-   "_fresh": 0.7400964089251281,
+   "_fresh": 0.5555156538101398,
    "_fp": "napoletani prestito punto ambrosino rao obaretin",
-   "age_minutes": 208
+   "age_minutes": 407
   },
   {
    "title": "Noa Lang, torna di moda la pista Ajax: il Napoli fissa una condizione",
@@ -1286,14 +1075,14 @@
    "published": "2026-12-26T19:44:00+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/4e/4e392d8ba0e76c918849f0b9abec565b-14296-oooz0000.jpeg",
    "id": "7b785d23b82b",
-   "age_minutes": 224,
+   "age_minutes": 423,
    "also": [
     {
      "source": "Calciomercato.it",
      "link": "https://www.calciomercato.it/2026/12/26/inter-caccia-al-difensore-torna-di-moda-una-pista-in-serie-a-cm/"
     }
    ],
-   "score": 6.293
+   "score": 5.571
   },
   {
    "title": "Politano apre al Besiktas! Romano chiarisce: \"Ad oggi però non c'è trattativa col Napoli\"",
@@ -1305,9 +1094,9 @@
    "published": "2026-12-26T19:30:00+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/cd/cd588b7bc3a89136fa5668fcbe9bd5ac-30273-oooz0000.jpeg",
    "id": "7d8606db065e",
-   "age_minutes": 238,
+   "age_minutes": 437,
    "also": [],
-   "score": 7.635
+   "score": 6.928
   },
   {
    "title": "Lecce, ecco il sostituto di Di Francesco: è alla sua prima esperienza in Serie A",
@@ -1330,9 +1119,9 @@
    "published": "2026-12-26T19:00:00+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/ef/efa45f9218ecd780e26666e0b7c1b774-44014-oooz0000.jpeg",
    "id": "f01096237c16",
-   "age_minutes": 268,
+   "age_minutes": 467,
    "also": [],
-   "score": 5.515
+   "score": 4.838
   },
   {
    "title": "\"Napoletani\" in prestito: il punto su Cajuste, Lindstrom, Ngonge, Mazzocchi, Folorunsho",
@@ -1344,34 +1133,45 @@
    "published": "2026-12-26T18:45:00+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/11/111af124d92589061aa10ab5318544fa-80691-oooz0000.jpeg",
    "id": "cbf27beb7ccc",
-   "age_minutes": 283,
+   "age_minutes": 482,
    "also": [],
-   "score": 7.457
+   "score": 6.794
   },
   {
-   "title": "Clamoroso derby campano: l'Avellino travolge 6-0 la Juve Stabia! Cheddira fa doppietta",
-   "link": "https://www.tuttonapoli.net/notizie/clamoroso-derby-campano-avellino-travolge-6-0-juve-stabia-cheddira-doppietta-665788",
-   "summary": "Clamoroso risultato nel derby campano che ha aperto la diciannovesima giornata di Serie B: l'Avellino ha travolto la Juve Stabia con un netto 6-0 allo stadio Partenio-Lombardi.",
-   "source": "TuttoNapoli",
+   "title": "Moretto esclude un possibile ritorno di Gimenez: \"Scenario che non contemplo\"",
+   "link": "https://www.milannews.it/calciomercato-milan/moretto-esclude-possibile-ritorno-gimenez-scenario-contemplo-640798",
+   "summary": "Matteo Moretto, in un video sul canale YouTube di Fabrizio Romano, parla delle ultime voci che riguardano Santi Gimenez.",
+   "source": "MilanNews",
    "source_weight": 0.8,
-   "scope": "Napoli",
-   "published": "2026-12-26T18:30:00+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/e8/e80d751496f40ccce83851698b2cf074-96486-oooz0000.jpeg",
-   "id": "9c6070fa1921"
+   "scope": "Milan",
+   "published": "2026-12-27T00:00:24+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/33/339ed0814f16fb6108076c6f8bdae215-65968-oooz0000.jpeg",
+   "id": "595cd89a302c"
   },
   {
-   "title": "Lukaku già verso l'addio al Fenerbahce, ipotesi ritorno in Serie A: cambia anche agente",
-   "link": "https://www.tuttonapoli.net/notizie/romano-lukaku-addio-fenerbahce-ritorno-serie-a-nuovo-agente-665748",
-   "summary": "A pochi mesi dall'addio al Napoli, Romelu Lukaku potrebbe cambiare nuovamente squadra.",
-   "source": "TuttoNapoli",
+   "title": "Gli infortuni limitano (ancora) Zeroli: il punto sul suo prestito al Sudtirol",
+   "link": "https://www.milannews.it/news/milan-kevin-zeroli-prestito-sudtirol-serie-b-infortuni-minuti-2026-640733",
+   "summary": "Il report del prestito di Kevin Zeroli al Sudtirol in Serie B.",
+   "source": "MilanNews",
    "source_weight": 0.8,
-   "scope": "Napoli",
-   "published": "2026-12-26T18:15:12+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/tuttonapoli.net/img_notizie/thumb3/39/39dbc54c17163b3a11b6c30c5b47c964-47404-oooz0000.jpeg",
-   "id": "6a375f277581",
-   "age_minutes": 313,
+   "scope": "Milan",
+   "published": "2026-12-26T23:52:49+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/f8/f8f54fc0145886951ca5ee89762cde04-81315-oooz0000.jpeg",
+   "id": "5c65ab4b680e",
+   "age_minutes": 174,
    "also": [],
-   "score": 6.745
+   "score": 6.31
+  },
+  {
+   "title": "Dall’infortunio alla spalla al primo gol con la maglia del Milan, un 2026 agrodolce per Camarda. Questi i suoi numeri",
+   "link": "https://www.milannews.it/news/dall-infortunio-spalla-gol-maglia-milan-2026-agrodolce-camarda-numeri-640657",
+   "summary": "Francesco Camarda ha vissuto un 2026 parecchio complicato.",
+   "source": "MilanNews",
+   "source_weight": 0.8,
+   "scope": "Milan",
+   "published": "2026-12-26T23:36:08+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/97/971863a9869ca201d4d660e68165128e-52570-oooz0000.jpeg",
+   "id": "a37be7b1dc63"
   },
   {
    "title": "Milan Femminile, mister Bruzzano: \"Da quando sono arrivato ho visto un atteggiamento molto positivo e volenteroso da parte di tutte le ragazze\"",
@@ -1383,9 +1183,9 @@
    "published": "2026-12-26T23:20:03+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/64/64f28eb193a2bf0207686077a5857b74-63746-oooz0000.jpeg",
    "id": "4183624b073f",
-   "age_minutes": 8,
+   "age_minutes": 207,
    "also": [],
-   "score": 5.952
+   "score": 4.966
   },
   {
    "title": "Calciomercato Milan: il punto di Bianchin. Van Dijk, Endrick e il rinnovo di Rabiot",
@@ -1397,9 +1197,9 @@
    "published": "2026-12-26T23:04:43+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/1b/1be751bfadf57bf5944f777b3dcbb2b5-99035-oooz0000.jpeg",
    "id": "a015d301709b",
-   "age_minutes": 23,
+   "age_minutes": 222,
    "also": [],
-   "score": 11.065
+   "score": 10.101
   },
   {
    "title": "Come sta andando Andrej Kostic in Olanda con lo Sparta Rotterdam?",
@@ -1411,9 +1211,9 @@
    "published": "2026-12-26T22:48:03+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/79/79d2412f1451dce9aeff9680b55a08b6-61477-oooz0000.jpeg",
    "id": "1d816769563a",
-   "age_minutes": 40,
+   "age_minutes": 239,
    "also": [],
-   "score": 5.773
+   "score": 4.832
   },
   {
    "title": "Pellegatti spera: “Rrahmani sarebbe la soluzione ideale, trattativa col Besiktas in stand-by”",
@@ -1425,9 +1225,9 @@
    "published": "2026-12-26T22:32:15+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/93/932abf3598e9f3479c4c7e1573e809f5-52098-oooz0000.jpeg",
    "id": "be49c7682f63",
-   "age_minutes": 56,
+   "age_minutes": 254,
    "also": [],
-   "score": 6.888
+   "score": 5.968
   },
   {
    "title": "Bianchin: \"Krosche? Dico che Gardiner e Tiago Estevao continueranno ad avere un ruolo propositivo\"",
@@ -1450,9 +1250,9 @@
    "published": "2026-12-26T22:00:00+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/4c/4c64d5ae9952dd39652a0d937cadb111-55786-oooz0000.jpeg",
    "id": "93d83c0d612d",
-   "age_minutes": 88,
+   "age_minutes": 287,
    "also": [],
-   "score": 5.521
+   "score": 4.642
   },
   {
    "title": "Per Vieri lo scudetto è lotta a quattro: “Solo Inter e Lazio? No ci sono anche Milan e Roma”",
@@ -1541,9 +1341,9 @@
    "published": "2026-12-26T19:52:14+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/3b/3bff9cd5d577dc800654b4c42fa77fc8-95494-oooz0000.jpeg",
    "id": "e4c320334b63",
-   "age_minutes": 216,
+   "age_minutes": 414,
    "also": [],
-   "score": 6.127
+   "score": 5.397
   },
   {
    "title": "Fabrizio Romano: \"Ait-Nouri è stato proposto a Juventus e Milan\"",
@@ -1555,9 +1355,9 @@
    "published": "2026-12-26T19:35:53+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/df/dfdc9bf2bff835c56e8f768b34b48f1b-73464-oooz0000.jpeg",
    "id": "75fe83cad608",
-   "age_minutes": 232,
+   "age_minutes": 431,
    "also": [],
-   "score": 6.459
+   "score": 5.746
   },
   {
    "title": "Dribbling, assist e risorsa dalla panchina: questi i numeri di Hutchinson nel 2026",
@@ -1569,9 +1369,9 @@
    "published": "2026-12-26T19:20:31+00:00",
    "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/2f/2fe8ac8b058ae0f3b7ad39572bd27d79-97337-oooz0000.jpeg",
    "id": "9f42b146e3c6",
-   "age_minutes": 247,
+   "age_minutes": 446,
    "also": [],
-   "score": 4.796
+   "score": 4.099
   },
   {
    "title": "Bianchin evidenzia: \"Mi pare che Amorim abbia abbassato di un tono il suo modo di esprimersi\"",
@@ -1585,266 +1385,254 @@
    "id": "e9778601cbbf"
   },
   {
-   "title": "Pellegatti non ha dubbi: “Scamacca lo prenderei subito, gennaio sarà un mese tremendo”",
-   "link": "https://www.milannews.it/news/pellegatti-dubbi-scamacca-prenderei-subito-gennaio-mese-tremendo-640691",
-   "summary": "Nel suo canale YouTube, Carlo Pellegatti ha parlato dei presunti contatti tra Milan e Atalanta per un trasferimento di Gianluca Scamacca in rossonero. Queste le sue parole.",
-   "source": "MilanNews",
-   "source_weight": 0.8,
-   "scope": "Milan",
-   "published": "2026-12-26T18:48:37+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/f2/f2c77652dc8b5d09bb555061e3a116a3-39150-oooz0000.jpeg",
-   "id": "d19c39881b79",
-   "age_minutes": 279,
+   "title": "Diogo Costa star del Porto e della Nazionale: \"Devo tanto a Conceicao, qui grazie a lui\"",
+   "link": "https://www.tuttomercatoweb.com/calcio-estero/diogo-costa-star-porto-nazionale-devo-conceicao-lui-2307312",
+   "summary": "Diogoo Costa, portiere della nazionale portoghese, e capitano del Porto, è stato lanciato proprio da Sergio Conceição, oggi uno dei migliori portiere in circolazione.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T23:30:49+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/66/669666a7dd46066b032f55b2dc4dde1e-62115-oooz0000.jpeg",
+   "id": "beabd2482d03"
+  },
+  {
+   "title": "Arezzo, Caserta: \"Mercato? Tanto poi gli affari si faranno nell'ultima settimana...\"",
+   "link": "https://www.tuttomercatoweb.com/serie-b/arezzo-caserta-mercato-affari-ultima-settimana-2307303",
+   "summary": "L'allenatore dell'Arezzo, Fabio Caserta, è intervenuto alla vigilia della sfida contro il Vicenza per presentare la gara valida per la 19^ giornata di Serie B.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T23:23:00+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/13/130a4099e56bef18af062deca34647a1-50964-oooz0000.jpeg",
+   "id": "3b2eb1eb3aba",
+   "age_minutes": 204,
    "also": [],
-   "score": 4.27
+   "score": 6.929
   },
   {
-   "title": "Coppa Italia Women, andata quarti di finale: Milan-Juventus il 19 gennaio alle 18",
-   "link": "https://www.milannews.it/milan-femminile/coppa-italia-women-andata-quarti-finale-milan-juventus-19-gennaio-18-640650",
-   "summary": "Sarà la sfida tra Milan e Juventus, in programma martedì 19 gennaio alle 18, ad aprire l’andata dei quarti di finale di Coppa Italia Women.",
-   "source": "MilanNews",
-   "source_weight": 0.8,
-   "scope": "Milan",
-   "published": "2026-12-26T18:32:19+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/9b/9b27f36507d09635dbad474c3903a410-54997-oooz0000.jpeg",
-   "id": "8896b3f796d6"
-  },
-  {
-   "title": "Bianchin: \"Il Milan ha scoperto un progetto di campione come ai bei tempi\"",
-   "link": "https://www.milannews.it/news/luca-bianchin-milan-diego-moreira-progetto-campione-bilancio-640767",
-   "summary": "Luca Bianchin, giornalista de La Gazzetta dello Sport, è stato intervistato in esclusiva da MilanNews.",
-   "source": "MilanNews",
-   "source_weight": 0.8,
-   "scope": "Milan",
-   "published": "2026-12-26T18:16:03+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/milannews.it/img_notizie/thumb3/a3/a3514ee0cf5476485f3a57c6aac60bcf-72981-oooz0000.jpeg",
-   "id": "ada46d1e2e09"
-  },
-  {
-   "title": "Se il morale è a pezzi, non basterà il mercato",
-   "link": "https://www.fcinternews.it/editoriale/morale-pezzi-bastera-mercato-1026370",
-   "summary": "La tristezza si sposa alla poesia, non al calcio. Non a chi come l'Inter ha (dovrebbe avere) vento in poppa e nuovi traguardi in testa.",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T23:00:00+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/38/38f63b1c773d35415ba90f73a36aded0-56063-oooz0000.jpeg",
-   "id": "cfe5ea81a286",
-   "age_minutes": 28,
+   "title": "Ciclismo in lutto, è morto Ernesto Colnago, addio al maestro delle due ruote",
+   "link": "https://www.tuttomercatoweb.com/altre-notizie/ciclismo-lutto-morto-ernesto-colnago-addio-maestro-ruote-2307325",
+   "summary": "Il mondo del ciclismo e dello sport e della manifattura italiana piange la scomparsa di una delle sue icone più luminose, nel giorno di Santo Stefano si è spento all'età di novantaquattro anni Ernesto Colnago, il…",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T23:19:10+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/8c/8c0703169b400c6db64a2a4e5373c97d-14932-oooz0000.jpeg",
+   "id": "446c06b8a551",
+   "age_minutes": 207,
    "also": [],
-   "score": 7.039
+   "score": 6.913
   },
   {
-   "title": "Altro grave errrore di Donnarumma, Maresca: \"Dovremo farlo riposare...\"",
-   "link": "https://www.fcinternews.it/mercato/grave-errrore-donnarumma-maresca-dovremo-farlo-riposare-1026374",
-   "summary": "Non è certamente un periodo facile per Gianluigi Donnarumma.",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T22:49:47+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/30/30b1b47cdce9242e344e5451ff2dfa9c-69055-oooz0000.jpeg",
-   "id": "a798c2755192"
+   "title": "Everton, Barry sogna la Francia: \"Avevo detto che sarei arrivato in nazionale a 25 anni\"",
+   "link": "https://www.tuttomercatoweb.com/calcio-estero/everton-barry-sogna-francia-avevo-arrivato-nazionale-25-anni-2307269",
+   "summary": "Il nuovo corso della nazionale francese targato Zinedine Zidane ha aperto le porte a diversi volti nuovi, alimentando le speranze di tanti giovani talenti transalpini.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T23:15:23+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/9a/9aeffd84ca6ee09bfa6e1044477419b0-04854-oooz0000.jpeg",
+   "id": "52e8cf971f07"
   },
   {
-   "title": "35 partite consecutive in gol in tutte le competizioni: numeri mozzafiato per l'Inter",
-   "link": "https://www.fcinternews.it/focus/35-partite-consecutive-gol-inter-riscrive-pezzo-storia-1026367",
-   "summary": "Ripetiamo molto spesso che i dati difensivi vanno migliorati. Ma davanti c'è un'Inter che decolla in ogni partita, segnando davvero tantissimo.",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T22:34:34+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/1f/1f4e2d57b97ed4af2fd0d26e625dd6a2-91030-oooz0000.jpeg",
-   "id": "a87ac91dfa83"
+   "title": "Morte Gregorio Mauro, oggi il funerale",
+   "link": "https://www.tuttomercatoweb.com/altre-notizie/morte-gregorio-mauro-funerale-2307324",
+   "summary": "Un grave lutto ha colpito nelle ultime ore il mondo del calcio italiano e in particolare la città di Catanzaro, nel pomeriggio di Santo Stefano si è spento all'età di sessantanove anni Gregorio Mauro, ex calciatore e allenatore nonché fratello maggiore...",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T23:12:09+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/d2/d29c70a77126adc5073a4ce2310bb7f4-52804-oooz0000.jpeg",
+   "id": "29d4142888e0"
   },
   {
-   "title": "Pavard al comando in Europa: nessun difensore meglio di lui nei tackle",
-   "link": "https://www.fcinternews.it/stats/pavard-comando-europa-difensore-tackle-1026371",
-   "summary": "Benjamin Pavard primeggia in una particolare statistica difensiva relativa ai sette principali campionati europei.",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T22:20:01+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/b4/b41016cc768210cb527a8f8d2baaa00b-07093-oooz0000.jpeg",
-   "id": "a37c3b9d6a2b"
+   "title": "Paura per Simone Inzaghi, operato d'urgenza per appendicite",
+   "link": "https://www.tuttomercatoweb.com/serie-a/paura-simone-inzaghi-operato-urgenza-appendicite-2307323",
+   "summary": "Spavento improvviso ma fortunatamente gia rientrato per Simone Inzaghi, l'allenatore dell'Al-Hilal e stato infatti sottoposto a un intervento chirurgico d'urgenza per appendicite acuta proprio durante i giorni di festa trascorse in Italia in occasione...",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T23:08:05+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/24/24bf759030e86705aa003169ddbe1843-06119-oooz0000.jpeg",
+   "id": "50c55fc1d155"
   },
   {
-   "title": "Anno solare 2026, Inter dietro solamente al Barcellona per punti conquistati",
-   "link": "https://www.fcinternews.it/stats/solare-2026-inter-solamente-barcellona-punti-conquistati-1026369",
-   "summary": "C'è un anno solare da incorniciare in casa Inter. Se consideriamo la classifica della Serie A nell'anno solare l'Inter ha messo a referto la bellezza di 88 punti in 38 partite, segnando 102 gol e subendone 46.",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T22:00:18+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/f2/f2bff8107404af427d5e975c409f4f70-79903-oooz0000.jpeg",
-   "id": "c1d8c4b1e30a"
+   "title": "Catanzaro, Mignani: \"Stiamo crescendo di partita in partita. Vogliamo vincere con l'Empoli\"",
+   "link": "https://www.tuttomercatoweb.com/serie-b/catanzaro-mignani-stiamo-crescendo-partita-partita-vogliamo-vincere-empoli-2307238",
+   "summary": "Seconda partita consecutiva al Ceravolo per il Catanzaro, che domani ospiterà l’Empoli con l’obiettivo di tornare al successo dopo il pareggio contro l’Arezzo.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T23:07:08+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/ca/ca7eaeb25db7b885964fb160edede29d-24910-oooz0000.jpeg",
+   "id": "2f5a7a9f5e77"
   },
   {
-   "title": "Roma, Dybala amaro: \"Avrei voluto dare di più. Nel 2027 farò meglio\"",
-   "link": "https://www.fcinternews.it/il-resto-della-a/roma-dybala-amaro-avrei-voluto-dare-piu-2027-meglio-1026363",
-   "summary": "Tra la soddisfazione per il ritorno in Champions League e le difficoltà vissute sul piano personale, Paulo Dybala saluta il 2026 con un messaggio rivolto ai tifosi della Roma.",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T21:46:01+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/65/65a11e59238a723799f7f4549567b947-39757-oooz0000.jpeg",
-   "id": "115923895052"
-  },
-  {
-   "title": "Simone Inzaghi, operazione chirurgica d’urgenza: la nota dell’Al Hilal",
-   "link": "https://www.fcinternews.it/ex-nerazzurri/simone-inzaghi-operazione-chirurgica-d-urgenza-nota-dell-al-hilal-1026373",
-   "summary": "L’allenatore Simone Inzaghi, fa sapere l'Al-Hilal, ha dovuto sottoporsi a un intervento chirurgico d’urgenza.",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T21:34:28+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/74/742c2fd44e1da15ea130180698f2df1c-92710-409o0o1493o1083z0ba9.jpeg",
-   "id": "437cc83ac1bf"
-  },
-  {
-   "title": "L'informazione di FcInterNews.it sempre con te: scarica la nostra app",
-   "link": "https://www.fcinternews.it/news/informazione-fcinternews-te-scarica-app-1013409",
-   "summary": "Sito, m-site, social,.",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T21:20:00+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/77/77fffd462fca02e66291eccbbebe1687-21747-oooz0000.jpeg",
-   "id": "622e35dd4343"
-  },
-  {
-   "title": "Romano: “L’Inter non ha mai pensato di sostituire Chivu. Ma da qui a maggio…”",
-   "link": "https://www.fcinternews.it/copertina/romano-l-inter-pensato-sostituire-chivu-maggio-1026372",
-   "summary": "Nell'ultimo video pubblicato su YouTube, Fabrizio Romano ha fatto il punto valutativo della situazione relativa alle parole di Marotta su Chivu.",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T21:00:33+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/6c/6cd1c0a4a2be47e7bf1a9563f59b5e47-00691-oooz0000.jpeg",
-   "id": "1000e01aad90"
-  },
-  {
-   "title": "Avvio di anno di fuoco per la squadra di Chivu: un gennaio che può dire tanto",
-   "link": "https://www.fcinternews.it/focus/avvio-fuoco-squadra-chivu-gennaio-1026366",
-   "summary": "Se il 2026 si è concluso non proprio come l'Inter avrebbe desiderato, con una sola vittoria nelle ultime cinque partite giocate, ecco che il nuovo anno inizia con tanti impegni ravvicinati per l'Inter e un mese di gennaio che può ...",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T20:40:26+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/3b/3ba13a4646a03a2189921e0ccce254f4-57914-oooz0000.jpeg",
-   "id": "6f001a5fbb39"
-  },
-  {
-   "title": "Lazio, Taylor: \"Ci dicevano di lottare per salvarci, poi vedi cosa sta succedendo ora...\"",
-   "link": "https://www.fcinternews.it/il-resto-della-a/lazio-taylor-ci-dicevano-lottare-salvarci-vedi-succedendo-ora-1026365",
-   "summary": "In un'intervista concessa al quotidiano olandese Algemeen Dagblad, Kenneth Taylor ha raccontato i segreti della Lazio, soffermandosi soprattutto sull'importanza di Gennaro Gattuso nella crescita del gruppo biancoceleste.",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T20:20:01+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/86/8603fe69b37fba84302e3537c170b032-57563-oooz0000.jpeg",
-   "id": "dcf77e71bd10"
-  },
-  {
-   "title": "Inter, potenzialità offensive superlative. Ma i numeri difensivi vanno capovolti",
-   "link": "https://www.fcinternews.it/in-primo-piano/inter-potenzialita-offensive-superlative-serve-equilibrio-maggiore-1026364",
-   "summary": "C'è un'Inter che vola in fase offensiva e un'Inter che va spesso a sbandare in difesa.",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T20:00:47+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/99/994073596a593a53e395999fec948501-68048-oooz0000.jpeg",
-   "id": "1a1ad2a17d41"
-  },
-  {
-   "title": "Liverpool fermato dall’Hull City: non basta il vantaggio firmato da Mc Allister",
-   "link": "https://www.fcinternews.it/eurorivali/liverpool-1026368",
-   "summary": "Sarà il prossimo avversario dell'Inter in Champions League. Stiamo parlando del Liverpool, che non sta certamente vivendo una stagione così esaltante sul piano dei risultati in Premier League.",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T19:40:50+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/d1/d106fe7a5f4ba9375af96ab6d79a2964-88164-oooz0000.jpeg",
-   "id": "801e6816443b"
-  },
-  {
-   "title": "Le notizie principali e tutti gli approfondimenti sul tuo telefono: iscriviti al canale WhatsApp di FcInterNews",
-   "link": "https://www.fcinternews.it/news/notizie-principali-approfondimenti-telefono-iscriviti-canale-whatsapp-fcinternews-1004366",
-   "summary": "FcInterNews ha deciso di ampliare la propria presenza sui social. Più contenuti e prodotti social senza snaturare il nostro modo di fare informazione e di rapportarci con il mondo Inter.",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T19:20:00+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/de/de457a312296a97d9a87910c8f8a31e3-63844-oooz0000.jpg",
-   "id": "fa10a93bddeb"
-  },
-  {
-   "title": "Thuram miglior attaccante della Serie A per media voto per TMW. Anche Esposito in top 10",
-   "link": "https://www.fcinternews.it/news/thuram-miglior-attaccante-serie-media-voto-i-tmw-i-esposito-top-10-1026361",
-   "summary": "È Marcus Thuram il miglior attaccante della Serie A per media voto dopo le prime 16 giornate di campionato. Il francese guida la speciale classifica con 6,86, davanti a Gustavo Varela e Mattia Zaccagni.",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T19:05:01+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/a2/a2e51e503ea0c1baa3807fe41ab6e020-31460-oooz0000.jpeg",
-   "id": "a6585313ebe6"
-  },
-  {
-   "title": "Reel, video, approfondimenti e curiosità sul mondo Inter: segui FcInterNews anche su Tik Tok",
-   "link": "https://www.fcinternews.it/news/reel-video-approfondimenti-curiosita-inter-segui-fcinternews-tik-tok-1013404",
-   "summary": "FcInterNews ha deciso di ampliare la propria presenza sui social. Più contenuti e prodotti senza snaturare il nostro modo di fare informazione e di rapportarci con il mondo nerazzurro.",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T18:50:00+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/10/100648c0d18710807bc38439a5a6b75b-63283-oooz0000.jpeg",
-   "id": "b236148158cc"
-  },
-  {
-   "title": "Rampulla: \"L'Inter non può avere la pancia piena dall'oggi al domani\"",
-   "link": "https://www.fcinternews.it/news/rampulla-l-inter-pancia-piena-domani-1026333",
-   "summary": "Nel corso di un recente intervento su TMW, l'ex portiere Michelangelo Rampulla ha analizzato il momento di crisi dell'Inter, focalizzandosi sull'esito della Supercoppa italiana persa contro la Lazio: \"Non è che da oggi a doman ...",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T18:35:00+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/51/517b093fec62d7378222885a69a5551f-18667-oooz0000.jpeg",
-   "id": "ec9d524f217f"
-  },
-  {
-   "title": "Buso: \"La Lazio mi ha entusiasmato contro l'Inter. Gattuso è sottovalutato\"",
-   "link": "https://www.fcinternews.it/news/buso-la-lazio-entusiasmato-inter-gattuso-sottovalutato-1026358",
-   "summary": "Intervenuto ai microfoni di TMW News, Renato Buso, ex calciatore della Lazio, ha analizzato il momento straordinario della formazione biancoceleste, capolista in Serie A e fresca vincitrice della Supercoppa Italiana contro l'Inter.",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T18:20:01+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/fb/fb4f2c46da0e0f55adf46edb43e530ba-13528-oooz0000.jpeg",
-   "id": "1792eb373730"
-  },
-  {
-   "title": "UFFICIALE - Lecce, Calabro è il nuovo allenatore: il comunicato",
-   "link": "https://www.fcinternews.it/il-resto-della-a/ufficiale-lecce-calabro-allenatore-comunicato-1026362",
-   "summary": "Il Lecce riparte da Calabro. Di seguito il comunicato: \"L’U.",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T18:05:54+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/4c/4c5628a535e6e624338e79707b57024f-71820-oooz0000.jpeg",
-   "id": "5af9b42e9db2",
-   "age_minutes": 322,
+   "title": "Calciomercato no stop - Indiscrezioni, trattative e retroscena del 26 dicembre",
+   "link": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-i-stop-indiscrezioni-trattative-retroscena-26-dicembre-2307317",
+   "summary": "ADDIO NAPOLI, LUCCA SI DIRIGE TRA LE BRACCIA DI DDR.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T23:00:54+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/2e/2eeb02f2e99ad107b14e529564f1dea8-78096-oooz0000.jpeg",
+   "id": "908a8018bc3f",
+   "age_minutes": 226,
    "also": [],
-   "score": 5.711
+   "score": 9.635
   },
   {
-   "title": "Bonazzoli dominatore in cadetteria. Un club di A ci pensa per gennaio",
-   "link": "https://www.fcinternews.it/ex-nerazzurri/bonazzoli-dominatore-cadetteria-club-pensa-gennaio-1026338",
-   "summary": "Potrebbe profilarsi un ritorno in Serie A per Federico Bonazzoli.",
-   "source": "FcInterNews",
-   "source_weight": 0.8,
-   "scope": "Inter",
-   "published": "2026-12-26T17:50:00+00:00",
-   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/cd/cd9d98fd79a3a4c52bb7652267d675e7-54414-923o203o2483o1763z14fc.jpeg",
-   "id": "ba4748585f75"
+   "title": "27 dicembre 1949, il record nel calcio professionistico inglese. Oltre un milione di persone",
+   "link": "https://www.tuttomercatoweb.com/accadde-oggi/27-dicembre-1949-record-calcio-professionistico-inglese-milione-2307130",
+   "summary": "Il 27 dicembre 1949 la Football League registra il più alto numero di spettatori paganti mai raggiunto in una singola giornata di campionato.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T23:00:47+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/41/41691b284a754131a81494c4370b1e7d-17980-oooz0000.jpeg",
+   "id": "fb3fab9c86f5"
+  },
+  {
+   "title": "Inter dopo un mercato estivo sbagliato ora due colpi. Oggi meglio Soule di Dybala. E se la spuntasse Inzaghi tra Spalletti e Conte? Gli errori di Paratici",
+   "link": "https://www.tuttomercatoweb.com/editoriale/inter-mercato-estivo-sbagliato-colpi-soule-dybala-spuntasse-inzaghi-spalletti-conte-errori-paratici-2307215",
+   "summary": "Considero Marotta il più abile dirigente del calcio italiano.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T23:00:01+00:00",
+   "image": "",
+   "id": "d2ba50553932",
+   "age_minutes": 227,
+   "also": [],
+   "score": 7.832
+  },
+  {
+   "title": "Il Lecce si affida al salentino Calabro. L'esordio in Serie A è di quelli complicati",
+   "link": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/tardi-serie-a-50enne-calabro-scommessa-lecce-2307305",
+   "summary": "Alla fine, per Santo Stefano, il Lecce ha annunciato l'allenatore che prenderà il posto di Eusebio Di Francesco.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T22:56:00+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/4c/4c5628a535e6e624338e79707b57024f-71820-oooz0000.jpeg",
+   "id": "5efc319dfd8b"
+  },
+  {
+   "title": "Man United, Pochettino: \"Non penso alla prossima stagione e non parliamo di cessioni\"",
+   "link": "https://www.tuttomercatoweb.com/calcio-estero/man-united-pochettino-non-penso-prossima-stagione-parliamo-cessioni-2307284",
+   "summary": "Prima risollevare il Manchester United, poi programmare il futuro.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T22:53:11+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/8f/8f7c93e3e1b339258df5b2d42e6a3c6e-14454-oooz0000.jpeg",
+   "id": "619d6e61dea9"
+  },
+  {
+   "title": "Juventus Next Gen, occhi sul classe 2005 Bonetti: è in scadenza, pure il Lecco interessato",
+   "link": "https://www.tuttomercatoweb.com/serie-c/juventus-next-gen-occhi-classe-2005-bonetti-scadenza-lecco-interessato-2307298",
+   "summary": "La Juventus Next Gen continua a scandagliare la Serie D alla ricerca di giovani talenti da far crescere in casa e, secondo quanto riportato da TuttoC.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T22:45:17+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/54/5430c5610a64506469710a4e0b820d55-59374-oooz0000.jpeg",
+   "id": "e5edc47b0301",
+   "age_minutes": 241,
+   "also": [],
+   "score": 6.771
+  },
+  {
+   "title": "Dalle suggestioni alla concretezza: il Lecce riparte da Calabro, che sa come si conquista una salvezza",
+   "link": "https://www.tuttomercatoweb.com/serie-a/suggestioni-concretezza-lecce-riparte-calabro-sa-conquista-salvezza-2307244",
+   "summary": "Dai nomi importanti alla concretezza.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T22:45:00+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/33/331a4de10b1a563c28367041cd9921d5-85089-oooz0000.jpeg",
+   "id": "d579a1c3141c"
+  },
+  {
+   "title": "Napoli grande manovre. Da Lucca a Rrahmani, da Politano a Lang quante operazioni possibili",
+   "link": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/napoli-manovre-lucca-rrahmani-politano-lang-operazioni-possibili-2307307",
+   "summary": "Napoli attivissimo sul mercato.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T22:41:38+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/26/26c2914dcbc4f2ba4a4cc321b213865b-51965-oooz0000.jpeg",
+   "id": "15c09a86e0fa",
+   "age_minutes": 245,
+   "also": [],
+   "score": 5.556
+  },
+  {
+   "title": "Samu Aghehowa fa gola alle big di Premier League, ma il Porto lavora al rinnovo",
+   "link": "https://www.tuttomercatoweb.com/calcio-estero/samu-aghehowa-gola-big-premier-league-porto-lavora-rinnovo-2307257",
+   "summary": "Cinquantacinque gol in 92 presenze con la maglia del Porto e un futuro ancora tutto da scrivere.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T22:38:57+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/05/05c3d0cb4eca4c561bf1c8a7119f64eb-81563-oooz0000.jpeg",
+   "id": "b3bfb7780682",
+   "age_minutes": 248,
+   "also": [],
+   "score": 6.745
+  },
+  {
+   "title": "Alessandro Canovi: “Napoli e Roma, serve il mercato. Fiorentina? Già speso tanto in estate. Gattuso, 2026 schizofrenico”",
+   "link": "https://www.tuttomercatoweb.com/a-tu-per-tu/alessandro-canovi-napoli-roma-serve-mercato-fiorentina-speso-estate-gattuso-2026-schizofrenico-2307314",
+   "summary": "“Chi deve fare mercato? Il Napoli sicuro.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T22:30:49+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/f1/f161b50ac37be5ee0720e5e1c3880d44-90239-oooz0000.jpeg",
+   "id": "092b5e17b0f1",
+   "age_minutes": 256,
+   "also": [],
+   "score": 6.713
+  },
+  {
+   "title": "Una rivoluzione inevitabile. Il futuro del calcio(mercato) sarà sempre più in mano all'AI",
+   "link": "https://www.tuttomercatoweb.com/serie-a/rivoluzione-inevitabile-calcio-mercato-mano-2294996",
+   "summary": "Per certi versi non possiamo sottrarci.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T22:30:00+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/80/80df4eb895af3136bf089667917b2b72-03235-oooz0000.jpeg",
+   "id": "e69e0ac5841f",
+   "age_minutes": 257,
+   "also": [],
+   "score": 6.709
+  },
+  {
+   "title": "Il Marotta pensiero, tra politica del calcio e mercato dell'Inter",
+   "link": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/marotta-pensiero-politica-calcio-mercato-inter-2307311",
+   "summary": "Molti i temi trattati dal presidente dell'Inter, Beppe Marotta, nell'intervista rilasciata a Sky e andata in onda in giornata.",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T22:26:00+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/4c/4cf82b4b2bf7773142f5d7befba74fa0-13969-oooz0000.jpeg",
+   "id": "abc541a6d24d",
+   "age_minutes": 261,
+   "also": [],
+   "score": 6.694
+  },
+  {
+   "title": "Carrarese, Abiuso: \"Prima parte di stagione positiva. Orgogliosi di essere tornati sulla retta via\"",
+   "link": "https://www.tuttomercatoweb.com/serie-b/carrarese-abiuso-prima-stagione-positiva-orgogliosi-tornati-retta-via-2307240",
+   "summary": "Fabio Abiuso, attaccante della Carrarese, è intervenuto ai microfoni ufficiali del club toscano alla vigilia dell’ultima partita del girone d’andata contro il Sudtirol: “Siamo consapevoli delle difficoltà che troveremo in quest’ultima partita dell’anno,...",
+   "source": "TuttoMercatoWeb",
+   "source_weight": 1.3,
+   "scope": "generalista",
+   "published": "2026-12-26T22:23:21+00:00",
+   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/e9/e9762d7a60840023c9ab5645c2f33b18-45128-oooz0000.jpeg",
+   "id": "2c7487a3442b"
   },
   {
    "title": "Serie A’s top assist providers of 2026: Inter star out in front",
@@ -2067,254 +1855,480 @@
    "id": "87dc05e3a8e3"
   },
   {
-   "title": "Arezzo, Caserta: \"Mercato? Tanto poi gli affari si faranno nell'ultima settimana...\"",
-   "link": "https://www.tuttomercatoweb.com/serie-b/arezzo-caserta-mercato-affari-ultima-settimana-2307303",
-   "summary": "L'allenatore dell'Arezzo, Fabio Caserta, è intervenuto alla vigilia della sfida contro il Vicenza per presentare la gara valida per la 19^ giornata di Serie B.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T23:23:00+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/13/130a4099e56bef18af062deca34647a1-50964-oooz0000.jpeg",
-   "id": "3b2eb1eb3aba",
-   "age_minutes": 5,
+   "title": "Se il morale è a pezzi, non basterà il mercato",
+   "link": "https://www.fcinternews.it/editoriale/morale-pezzi-bastera-mercato-1026370",
+   "summary": "La tristezza si sposa alla poesia, non al calcio. Non a chi come l'Inter ha (dovrebbe avere) vento in poppa e nuovi traguardi in testa.",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T23:00:00+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/38/38f63b1c773d35415ba90f73a36aded0-56063-oooz0000.jpeg",
+   "id": "cfe5ea81a286",
+   "age_minutes": 227,
    "also": [],
-   "score": 7.919
+   "score": 6.082
   },
   {
-   "title": "Ciclismo in lutto, è morto Ernesto Colnago, addio al maestro delle due ruote",
-   "link": "https://www.tuttomercatoweb.com/altre-notizie/ciclismo-lutto-morto-ernesto-colnago-addio-maestro-ruote-2307325",
-   "summary": "Il mondo del ciclismo e dello sport e della manifattura italiana piange la scomparsa di una delle sue icone più luminose, nel giorno di Santo Stefano si è spento all'età di novantaquattro anni Ernesto Colnago, il…",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T23:19:10+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/8c/8c0703169b400c6db64a2a4e5373c97d-14932-oooz0000.jpeg",
-   "id": "446c06b8a551",
-   "age_minutes": 9,
+   "title": "Altro grave errrore di Donnarumma, Maresca: \"Dovremo farlo riposare...\"",
+   "link": "https://www.fcinternews.it/mercato/grave-errrore-donnarumma-maresca-dovremo-farlo-riposare-1026374",
+   "summary": "Non è certamente un periodo facile per Gianluigi Donnarumma.",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T22:49:47+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/30/30b1b47cdce9242e344e5451ff2dfa9c-69055-oooz0000.jpeg",
+   "id": "a798c2755192"
+  },
+  {
+   "title": "35 partite consecutive in gol in tutte le competizioni: numeri mozzafiato per l'Inter",
+   "link": "https://www.fcinternews.it/focus/35-partite-consecutive-gol-inter-riscrive-pezzo-storia-1026367",
+   "summary": "Ripetiamo molto spesso che i dati difensivi vanno migliorati. Ma davanti c'è un'Inter che decolla in ogni partita, segnando davvero tantissimo.",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T22:34:34+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/1f/1f4e2d57b97ed4af2fd0d26e625dd6a2-91030-oooz0000.jpeg",
+   "id": "a87ac91dfa83"
+  },
+  {
+   "title": "Pavard al comando in Europa: nessun difensore meglio di lui nei tackle",
+   "link": "https://www.fcinternews.it/stats/pavard-comando-europa-difensore-tackle-1026371",
+   "summary": "Benjamin Pavard primeggia in una particolare statistica difensiva relativa ai sette principali campionati europei.",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T22:20:01+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/b4/b41016cc768210cb527a8f8d2baaa00b-07093-oooz0000.jpeg",
+   "id": "a37c3b9d6a2b"
+  },
+  {
+   "title": "Anno solare 2026, Inter dietro solamente al Barcellona per punti conquistati",
+   "link": "https://www.fcinternews.it/stats/solare-2026-inter-solamente-barcellona-punti-conquistati-1026369",
+   "summary": "C'è un anno solare da incorniciare in casa Inter. Se consideriamo la classifica della Serie A nell'anno solare l'Inter ha messo a referto la bellezza di 88 punti in 38 partite, segnando 102 gol e subendone 46.",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T22:00:18+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/f2/f2bff8107404af427d5e975c409f4f70-79903-oooz0000.jpeg",
+   "id": "c1d8c4b1e30a"
+  },
+  {
+   "title": "Roma, Dybala amaro: \"Avrei voluto dare di più. Nel 2027 farò meglio\"",
+   "link": "https://www.fcinternews.it/il-resto-della-a/roma-dybala-amaro-avrei-voluto-dare-piu-2027-meglio-1026363",
+   "summary": "Tra la soddisfazione per il ritorno in Champions League e le difficoltà vissute sul piano personale, Paulo Dybala saluta il 2026 con un messaggio rivolto ai tifosi della Roma.",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T21:46:01+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/65/65a11e59238a723799f7f4549567b947-39757-oooz0000.jpeg",
+   "id": "115923895052"
+  },
+  {
+   "title": "Simone Inzaghi, operazione chirurgica d’urgenza: la nota dell’Al Hilal",
+   "link": "https://www.fcinternews.it/ex-nerazzurri/simone-inzaghi-operazione-chirurgica-d-urgenza-nota-dell-al-hilal-1026373",
+   "summary": "L’allenatore Simone Inzaghi, fa sapere l'Al-Hilal, ha dovuto sottoporsi a un intervento chirurgico d’urgenza.",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T21:34:28+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/74/742c2fd44e1da15ea130180698f2df1c-92710-409o0o1493o1083z0ba9.jpeg",
+   "id": "437cc83ac1bf"
+  },
+  {
+   "title": "L'informazione di FcInterNews.it sempre con te: scarica la nostra app",
+   "link": "https://www.fcinternews.it/news/informazione-fcinternews-te-scarica-app-1013409",
+   "summary": "Sito, m-site, social,.",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T21:20:00+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/77/77fffd462fca02e66291eccbbebe1687-21747-oooz0000.jpeg",
+   "id": "622e35dd4343"
+  },
+  {
+   "title": "Romano: “L’Inter non ha mai pensato di sostituire Chivu. Ma da qui a maggio…”",
+   "link": "https://www.fcinternews.it/copertina/romano-l-inter-pensato-sostituire-chivu-maggio-1026372",
+   "summary": "Nell'ultimo video pubblicato su YouTube, Fabrizio Romano ha fatto il punto valutativo della situazione relativa alle parole di Marotta su Chivu.",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T21:00:33+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/6c/6cd1c0a4a2be47e7bf1a9563f59b5e47-00691-oooz0000.jpeg",
+   "id": "1000e01aad90"
+  },
+  {
+   "title": "Avvio di anno di fuoco per la squadra di Chivu: un gennaio che può dire tanto",
+   "link": "https://www.fcinternews.it/focus/avvio-fuoco-squadra-chivu-gennaio-1026366",
+   "summary": "Se il 2026 si è concluso non proprio come l'Inter avrebbe desiderato, con una sola vittoria nelle ultime cinque partite giocate, ecco che il nuovo anno inizia con tanti impegni ravvicinati per l'Inter e un mese di gennaio che può ...",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T20:40:26+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/3b/3ba13a4646a03a2189921e0ccce254f4-57914-oooz0000.jpeg",
+   "id": "6f001a5fbb39"
+  },
+  {
+   "title": "Lazio, Taylor: \"Ci dicevano di lottare per salvarci, poi vedi cosa sta succedendo ora...\"",
+   "link": "https://www.fcinternews.it/il-resto-della-a/lazio-taylor-ci-dicevano-lottare-salvarci-vedi-succedendo-ora-1026365",
+   "summary": "In un'intervista concessa al quotidiano olandese Algemeen Dagblad, Kenneth Taylor ha raccontato i segreti della Lazio, soffermandosi soprattutto sull'importanza di Gennaro Gattuso nella crescita del gruppo biancoceleste.",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T20:20:01+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/86/8603fe69b37fba84302e3537c170b032-57563-oooz0000.jpeg",
+   "id": "dcf77e71bd10"
+  },
+  {
+   "title": "Inter, potenzialità offensive superlative. Ma i numeri difensivi vanno capovolti",
+   "link": "https://www.fcinternews.it/in-primo-piano/inter-potenzialita-offensive-superlative-serve-equilibrio-maggiore-1026364",
+   "summary": "C'è un'Inter che vola in fase offensiva e un'Inter che va spesso a sbandare in difesa.",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T20:00:47+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/99/994073596a593a53e395999fec948501-68048-oooz0000.jpeg",
+   "id": "1a1ad2a17d41"
+  },
+  {
+   "title": "Liverpool fermato dall’Hull City: non basta il vantaggio firmato da Mc Allister",
+   "link": "https://www.fcinternews.it/eurorivali/liverpool-1026368",
+   "summary": "Sarà il prossimo avversario dell'Inter in Champions League. Stiamo parlando del Liverpool, che non sta certamente vivendo una stagione così esaltante sul piano dei risultati in Premier League.",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T19:40:50+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/d1/d106fe7a5f4ba9375af96ab6d79a2964-88164-oooz0000.jpeg",
+   "id": "801e6816443b"
+  },
+  {
+   "title": "Le notizie principali e tutti gli approfondimenti sul tuo telefono: iscriviti al canale WhatsApp di FcInterNews",
+   "link": "https://www.fcinternews.it/news/notizie-principali-approfondimenti-telefono-iscriviti-canale-whatsapp-fcinternews-1004366",
+   "summary": "FcInterNews ha deciso di ampliare la propria presenza sui social. Più contenuti e prodotti social senza snaturare il nostro modo di fare informazione e di rapportarci con il mondo Inter.",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T19:20:00+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/de/de457a312296a97d9a87910c8f8a31e3-63844-oooz0000.jpg",
+   "id": "fa10a93bddeb"
+  },
+  {
+   "title": "Thuram miglior attaccante della Serie A per media voto per TMW. Anche Esposito in top 10",
+   "link": "https://www.fcinternews.it/news/thuram-miglior-attaccante-serie-media-voto-i-tmw-i-esposito-top-10-1026361",
+   "summary": "È Marcus Thuram il miglior attaccante della Serie A per media voto dopo le prime 16 giornate di campionato. Il francese guida la speciale classifica con 6,86, davanti a Gustavo Varela e Mattia Zaccagni.",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T19:05:01+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/a2/a2e51e503ea0c1baa3807fe41ab6e020-31460-oooz0000.jpeg",
+   "id": "a6585313ebe6"
+  },
+  {
+   "title": "Reel, video, approfondimenti e curiosità sul mondo Inter: segui FcInterNews anche su Tik Tok",
+   "link": "https://www.fcinternews.it/news/reel-video-approfondimenti-curiosita-inter-segui-fcinternews-tik-tok-1013404",
+   "summary": "FcInterNews ha deciso di ampliare la propria presenza sui social. Più contenuti e prodotti senza snaturare il nostro modo di fare informazione e di rapportarci con il mondo nerazzurro.",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T18:50:00+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/10/100648c0d18710807bc38439a5a6b75b-63283-oooz0000.jpeg",
+   "id": "b236148158cc"
+  },
+  {
+   "title": "Rampulla: \"L'Inter non può avere la pancia piena dall'oggi al domani\"",
+   "link": "https://www.fcinternews.it/news/rampulla-l-inter-pancia-piena-domani-1026333",
+   "summary": "Nel corso di un recente intervento su TMW, l'ex portiere Michelangelo Rampulla ha analizzato il momento di crisi dell'Inter, focalizzandosi sull'esito della Supercoppa italiana persa contro la Lazio: \"Non è che da oggi a doman ...",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T18:35:00+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/51/517b093fec62d7378222885a69a5551f-18667-oooz0000.jpeg",
+   "id": "ec9d524f217f"
+  },
+  {
+   "title": "Buso: \"La Lazio mi ha entusiasmato contro l'Inter. Gattuso è sottovalutato\"",
+   "link": "https://www.fcinternews.it/news/buso-la-lazio-entusiasmato-inter-gattuso-sottovalutato-1026358",
+   "summary": "Intervenuto ai microfoni di TMW News, Renato Buso, ex calciatore della Lazio, ha analizzato il momento straordinario della formazione biancoceleste, capolista in Serie A e fresca vincitrice della Supercoppa Italiana contro l'Inter.",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T18:20:01+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/fb/fb4f2c46da0e0f55adf46edb43e530ba-13528-oooz0000.jpeg",
+   "id": "1792eb373730"
+  },
+  {
+   "title": "UFFICIALE - Lecce, Calabro è il nuovo allenatore: il comunicato",
+   "link": "https://www.fcinternews.it/il-resto-della-a/ufficiale-lecce-calabro-allenatore-comunicato-1026362",
+   "summary": "Il Lecce riparte da Calabro. Di seguito il comunicato: \"L’U.",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T18:05:54+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/4c/4c5628a535e6e624338e79707b57024f-71820-oooz0000.jpeg",
+   "id": "5af9b42e9db2",
+   "age_minutes": 521,
    "also": [],
-   "score": 7.897
+   "score": 5.085
   },
   {
-   "title": "Everton, Barry sogna la Francia: \"Avevo detto che sarei arrivato in nazionale a 25 anni\"",
-   "link": "https://www.tuttomercatoweb.com/calcio-estero/everton-barry-sogna-francia-avevo-arrivato-nazionale-25-anni-2307269",
-   "summary": "Il nuovo corso della nazionale francese targato Zinedine Zidane ha aperto le porte a diversi volti nuovi, alimentando le speranze di tanti giovani talenti transalpini.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T23:15:23+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/9a/9aeffd84ca6ee09bfa6e1044477419b0-04854-oooz0000.jpeg",
-   "id": "52e8cf971f07"
+   "title": "Bonazzoli dominatore in cadetteria. Un club di A ci pensa per gennaio",
+   "link": "https://www.fcinternews.it/ex-nerazzurri/bonazzoli-dominatore-cadetteria-club-pensa-gennaio-1026338",
+   "summary": "Potrebbe profilarsi un ritorno in Serie A per Federico Bonazzoli.",
+   "source": "FcInterNews",
+   "source_weight": 0.8,
+   "scope": "Inter",
+   "published": "2026-12-26T17:50:00+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/fcinternews.it/img_notizie/thumb3/cd/cd9d98fd79a3a4c52bb7652267d675e7-54414-923o203o2483o1763z14fc.jpeg",
+   "id": "ba4748585f75"
   },
   {
-   "title": "Morte Gregorio Mauro, oggi il funerale",
-   "link": "https://www.tuttomercatoweb.com/altre-notizie/morte-gregorio-mauro-funerale-2307324",
-   "summary": "Un grave lutto ha colpito nelle ultime ore il mondo del calcio italiano e in particolare la città di Catanzaro, nel pomeriggio di Santo Stefano si è spento all'età di sessantanove anni Gregorio Mauro, ex calciatore e allenatore nonché fratello maggiore...",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T23:12:09+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/d2/d29c70a77126adc5073a4ce2310bb7f4-52804-oooz0000.jpeg",
-   "id": "29d4142888e0"
+   "title": "Manchester United, Pochettino chiede guerrieri: rivoluzione a gennaio, la Juventus osserva",
+   "link": "https://www.tuttojuve.com/calciomercato/manchester-united-pochettino-chiede-guerrieri-rivoluzione-gennaio-juventus-osserva-805739",
+   "summary": "La situazione del Manchester United è sempre più preoccupante, dopo 16 giornate di Premier League, i Red Devils occupano l'ultimo posto in classifica, una situazione che il club inglese non viveva nel periodo natalizio da ben 90 ann ...",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-27T00:30:14+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/91/91ae02281c298b652641d61fae45bec3-34578-oooz0000.jpeg",
+   "id": "abb6f0148858"
   },
   {
-   "title": "Paura per Simone Inzaghi, operato d'urgenza per appendicite",
-   "link": "https://www.tuttomercatoweb.com/serie-a/paura-simone-inzaghi-operato-urgenza-appendicite-2307323",
-   "summary": "Spavento improvviso ma fortunatamente gia rientrato per Simone Inzaghi, l'allenatore dell'Al-Hilal e stato infatti sottoposto a un intervento chirurgico d'urgenza per appendicite acuta proprio durante i giorni di festa trascorse in Italia in occasione...",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T23:08:05+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/24/24bf759030e86705aa003169ddbe1843-06119-oooz0000.jpeg",
-   "id": "50c55fc1d155"
+   "title": "Calciomercato Juventus h24 - Juve su Dorgu, occasione Hojbjerg? Per gli esterni piace anche Mitchell",
+   "link": "https://www.tuttojuve.com/altre-notizie/calciomercato-juventus-h24-juve-su-dorgu-occasione-hojbjerg-per-gli-esterni-piace-anche-mitchell-805821",
+   "summary": "01: 30 - Pochettino chiede guerrieri, la Juve osserva - (Leggi qui) 01:15 - Juve, piace Mitchell - (Leggi qui) 01:00 - Hojbjerg a due milioni? - (Leggi qui) 00:15 - Juve, chieste informazioni per Dorgu - (Leggi qui)…",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-27T00:20:51+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/ef/ef78d985e28b95449f957f4bcce88068-48139-oooz0000.jpeg",
+   "id": "d42951268afa",
+   "age_minutes": 146,
+   "also": [
+    {
+     "source": "TuttoJuve",
+     "link": "https://www.tuttojuve.com/calciomercato/juventus-piace-tyrick-mitchell-occasione-scadenza-ostacolo-805751"
+    }
+   ],
+   "score": 9.039
   },
   {
-   "title": "Catanzaro, Mignani: \"Stiamo crescendo di partita in partita. Vogliamo vincere con l'Empoli\"",
-   "link": "https://www.tuttomercatoweb.com/serie-b/catanzaro-mignani-stiamo-crescendo-partita-partita-vogliamo-vincere-empoli-2307238",
-   "summary": "Seconda partita consecutiva al Ceravolo per il Catanzaro, che domani ospiterà l’Empoli con l’obiettivo di tornare al successo dopo il pareggio contro l’Arezzo.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T23:07:08+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/ca/ca7eaeb25db7b885964fb160edede29d-24910-oooz0000.jpeg",
-   "id": "2f5a7a9f5e77"
+   "title": "Juventus, piace Tyrick Mitchell: occasione in scadenza, ma c'è un ostacolo",
+   "link": "https://www.tuttojuve.com/calciomercato/juventus-piace-tyrick-mitchell-occasione-scadenza-ostacolo-805751",
+   "summary": "La Juventus continua a monitorare il mercato inglese alla ricerca di un rinforzo per la corsia mancina, tra i profili che interessano alla dirigenza bianconera figura quello di Tyrick Mitchell, esterno sinistro classe 1999 del Crystal Palace, giocato ...",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-27T00:15:10+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/14/149e0850f3626035707db571f33af268-70343-oooz0000.jpeg",
+   "id": "07121c5fc7dd",
+   "_kw": 2.2,
+   "_fresh": 0.8030138038403596,
+   "_fp": "juventus piace tyrick mitchell occasione scadenza ostacolo",
+   "age_minutes": 151
   },
   {
-   "title": "Calciomercato no stop - Indiscrezioni, trattative e retroscena del 26 dicembre",
-   "link": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-i-stop-indiscrezioni-trattative-retroscena-26-dicembre-2307317",
-   "summary": "ADDIO NAPOLI, LUCCA SI DIRIGE TRA LE BRACCIA DI DDR.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
+   "title": "Pagelle 2026, Kostic saluta a fine contratto, sei mesi da 5,5",
+   "link": "https://www.tuttojuve.com/approfondimenti/pagelle-2026-kostic-saluta-contratto-5-5-805738",
+   "summary": "Nessun dramma, nessuna polemica: solo un contratto arrivato alla fine e strade che si separano, Filip Kostić ha chiuso la sua avventura alla Juventus a scadenza e il 6 agosto 2026 ha firmato con il PSV Eindhoven, ripartendo dall'Olanda per un ...",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-27T00:00:31+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/f5/f5898432ab656981c0f3b73f6c36af49-06003-oooz0000.jpeg",
+   "id": "370326cd9dea"
+  },
+  {
+   "title": "Højbjerg a due milioni: conviene aspettare giugno?",
+   "link": "https://www.tuttojuve.com/calciomercato/hojbjerg-milioni-conviene-aspettare-giugno-805752",
+   "summary": "Il futuro di Pierre-Emile Højbjerg continua a tenere banco in Francia, l centrocampista danese dell'Olympique Marsiglia rappresenta uno dei profili più interessanti per rinforzare il reparto mediano della Juventus, soprattutto alla ...",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-26T23:45:30+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/5e/5eb4fab600a7f2a4297c2cee9316cf05-83982-oooz0000.jpeg",
+   "id": "4c13cceafea3"
+  },
+  {
+   "title": "Pagelle 2026, Miretti si allontana dalla Juve, sei mesi da 5,5",
+   "link": "https://www.tuttojuve.com/approfondimenti/pagelle-2026-miretti-allontana-juve-5-5-805736",
+   "summary": "Fabio Miretti rappresenta uno dei grandi interrogativi legati alla gestione dei giovani della Juventus negli ultimi anni, il centrocampista, cresciuto nel settore giovanile bianconero, ha lasciato Torino il 28 agosto 2026, trasferendosi al Beşiktaş ...",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-26T23:30:16+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/74/7452e1da60da8ba34bb97c91504b8fbc-70351-oooz0000.jpeg",
+   "id": "687fd31c8e34"
+  },
+  {
+   "title": "Juve, chieste informazioni per Dorgu, Pochettino non dice no",
+   "link": "https://www.tuttojuve.com/calciomercato/juve-chieste-informazioni-dorgu-pochettino-805749",
+   "summary": "La Juventus continua a monitorare il mercato degli esterni e tra i profili da seguire con particolare attenzione spunta quello di Patrick Dorgu, giocatore che conosce già il campionato italiano grazie alla sua…",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-26T23:15:09+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/fb/fb7af679d67af034c9bec5ba00dfde1c-05998-oooz0000.jpeg",
+   "id": "11654f8ba6fa",
+   "age_minutes": 211,
+   "also": [],
+   "score": 4.945
+  },
+  {
+   "title": "Alajbegovic: vice Yildiz o qualcosa di più? Le prospettive del talento bianconero",
+   "link": "https://www.tuttojuve.com/approfondimenti/alajbegovic-vice-yildiz-piu-prospettive-talento-bianconero-805748",
+   "summary": "Il ritorno di Kenan Yildiz rappresenta una delle notizie più importanti per la Juventus in vista del 2027, ma apre anche un interrogativo interessante: quale sarà il futuro di Kerim Alajbegovic? Il giovane talento bosniaco ha avuto la p ...",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-26T23:05:27+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/e4/e4a87a9e98f4b37485765c0dd72f25ab-88032-oooz0000.jpeg",
+   "id": "aaa0bb81be6a"
+  },
+  {
+   "title": "Douglas Luiz spegni Tik Tok. E lei Santita' Elkann si faccia vedere",
+   "link": "https://www.tuttojuve.com/firme-bianconere/santita-elkann-serve-miracolo-letterina-babbo-natale-805788",
+   "summary": "Lo so sono in ritardo e le letterine sono già tutte arrivate. Il 25 è passato, le renne sono a riposo e tu Babbo Natale starai finalmente con i piedi sul divano.",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-26T23:01:10+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/32/32dad724f2d5d627188bb5e92775015c-06564-oooz0000.jpeg",
+   "id": "48a9cb396b0e"
+  },
+  {
+   "title": "João Mário e la Fiorentina: possibile riscatto per gennaio?",
+   "link": "https://www.tuttojuve.com/calciomercato/joao-mario-pista-fiorentina-possibile-soluzione-gennaio-805740",
+   "summary": "Il futuro di João Mário rappresenta uno dei temi da monitorare in casa Juventus in vista della riapertura del calciomercato, il laterale portoghese potrebbe essere coinvolto in alcune operazioni in uscita, con la…",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
    "published": "2026-12-26T23:00:54+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/2e/2eeb02f2e99ad107b14e529564f1dea8-78096-oooz0000.jpeg",
-   "id": "908a8018bc3f",
-   "age_minutes": 27,
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/7f/7f98c68ffe74a058cbbd07b7989c19f1-39011-oooz0000.jpeg",
+   "id": "52a106bd4fd9",
+   "age_minutes": 226,
    "also": [],
-   "score": 10.594
+   "score": 7.685
   },
   {
-   "title": "27 dicembre 1949, il record nel calcio professionistico inglese. Oltre un milione di persone",
-   "link": "https://www.tuttomercatoweb.com/accadde-oggi/27-dicembre-1949-record-calcio-professionistico-inglese-milione-2307130",
-   "summary": "Il 27 dicembre 1949 la Football League registra il più alto numero di spettatori paganti mai raggiunto in una singola giornata di campionato.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T23:00:47+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/41/41691b284a754131a81494c4370b1e7d-17980-oooz0000.jpeg",
-   "id": "fb3fab9c86f5"
-  },
-  {
-   "title": "Inter dopo un mercato estivo sbagliato ora due colpi. Oggi meglio Soule di Dybala. E se la spuntasse Inzaghi tra Spalletti e Conte? Gli errori di Paratici",
-   "link": "https://www.tuttomercatoweb.com/editoriale/inter-mercato-estivo-sbagliato-colpi-soule-dybala-spuntasse-inzaghi-spalletti-conte-errori-paratici-2307215",
-   "summary": "Considero Marotta il più abile dirigente del calcio italiano.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T23:00:01+00:00",
-   "image": "",
-   "id": "d2ba50553932",
-   "age_minutes": 28,
+   "title": "Bernasconi vuole i bianconeri a tutti i costi ma l'Atalanta spara alto",
+   "link": "https://www.tuttojuve.com/tastiera-velenosa/bernasconi-vuole-bianconeri-costi-atalanta-spara-alto-805633",
+   "summary": "La volontà del giocatore, nel mercato di oggi, conta quasi quanto i soldi, quella di Lorenzo Bernasconi è chiara: il laterale sinistro dell'Atalanta vuole la Juventus, la vuole a tutti i costi e la vorrebbe già a…",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-26T22:55:18+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/e8/e8de124c88dfd26a7b615e31a5a8b249-55380-373o337o1396o1360z0d8a.jpeg",
+   "id": "a010d9dc03e4",
+   "age_minutes": 231,
    "also": [],
-   "score": 8.789
+   "score": 4.862
   },
   {
-   "title": "Il Lecce si affida al salentino Calabro. L'esordio in Serie A è di quelli complicati",
-   "link": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/tardi-serie-a-50enne-calabro-scommessa-lecce-2307305",
-   "summary": "Alla fine, per Santo Stefano, il Lecce ha annunciato l'allenatore che prenderà il posto di Eusebio Di Francesco.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T22:56:00+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/4c/4c5628a535e6e624338e79707b57024f-71820-oooz0000.jpeg",
-   "id": "5efc319dfd8b"
+   "title": "Sabatini: \"Zhegrova nella Fiorentina avrebbe un senso\"",
+   "link": "https://www.tuttojuve.com/altre-notizie/sabatini-zhegrova-fiorentina-senso-805818",
+   "summary": "Un rinforzo per la Fiorentina potrebbe arrivare dalla Juventus.",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-26T22:45:06+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/8a/8a57cb49fe06f428d00b12bc39be6b7c-29154-oooz0000.jpeg",
+   "id": "fbefc7463c1c"
   },
   {
-   "title": "Man United, Pochettino: \"Non penso alla prossima stagione e non parliamo di cessioni\"",
-   "link": "https://www.tuttomercatoweb.com/calcio-estero/man-united-pochettino-non-penso-prossima-stagione-parliamo-cessioni-2307284",
-   "summary": "Prima risollevare il Manchester United, poi programmare il futuro.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T22:53:11+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/8f/8f7c93e3e1b339258df5b2d42e6a3c6e-14454-oooz0000.jpeg",
-   "id": "619d6e61dea9"
-  },
-  {
-   "title": "Juventus Next Gen, occhi sul classe 2005 Bonetti: è in scadenza, pure il Lecco interessato",
-   "link": "https://www.tuttomercatoweb.com/serie-c/juventus-next-gen-occhi-classe-2005-bonetti-scadenza-lecco-interessato-2307298",
-   "summary": "La Juventus Next Gen continua a scandagliare la Serie D alla ricerca di giovani talenti da far crescere in casa e, secondo quanto riportato da TuttoC.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T22:45:17+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/54/5430c5610a64506469710a4e0b820d55-59374-oooz0000.jpeg",
-   "id": "e5edc47b0301",
-   "age_minutes": 43,
+   "title": "Calciomercato Juventus h24 - Il City apre al prestito di Aït-Nouri. Yildiz, due di picche, Bernasconi vuole la Juve! Fissato il prezzo per Zhegrova. Sondaggio per Leoni. Anche lo Sporting su Gatti",
+   "link": "https://www.tuttojuve.com/calciomercato/calciomercato-juventus-h24-fissato-il-prezzo-per-zhegrova-sondaggio-per-leoni-stop-emerson-805737",
+   "summary": "23:30 - Lione, alla ricerca di gol dopo il ko di Openda: nel mirino un bomber spagnolo - (Leggi qui) 23:00 - Ramsey, dal flop alla Juve al brillante avvio di carriera in panchina: ora è nel mirino del.",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-26T22:40:00+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/c9/c9388de703f04b014dd7c3cbe26c324d-51108-oooz0000.jpeg",
+   "id": "6b32d750bceb",
+   "age_minutes": 247,
    "also": [],
-   "score": 7.708
+   "score": 11.0
   },
   {
-   "title": "Dalle suggestioni alla concretezza: il Lecce riparte da Calabro, che sa come si conquista una salvezza",
-   "link": "https://www.tuttomercatoweb.com/serie-a/suggestioni-concretezza-lecce-riparte-calabro-sa-conquista-salvezza-2307244",
-   "summary": "Dai nomi importanti alla concretezza.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T22:45:00+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/33/331a4de10b1a563c28367041cd9921d5-85089-oooz0000.jpeg",
-   "id": "d579a1c3141c"
-  },
-  {
-   "title": "Napoli grande manovre. Da Lucca a Rrahmani, da Politano a Lang quante operazioni possibili",
-   "link": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/napoli-manovre-lucca-rrahmani-politano-lang-operazioni-possibili-2307307",
-   "summary": "Napoli attivissimo sul mercato.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T22:41:38+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/26/26c2914dcbc4f2ba4a4cc321b213865b-51965-oooz0000.jpeg",
-   "id": "15c09a86e0fa",
-   "age_minutes": 46,
+   "title": "Lione, alla ricerca di gol dopo il ko di Openda: nel mirino un bomber spagnolo",
+   "link": "https://www.tuttojuve.com/calciomercato/lione-ricerca-gol-ko-openda-mirino-bomber-spagnolo-805816",
+   "summary": "La lunga assenza di Loïs Openda costringe il Lione a intervenire sul mercato invernale.",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-26T22:30:54+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/2b/2b4efa3d08f04bb21c3be1de28f1d8f3-29720-oooz0000.jpeg",
+   "id": "03177c3f68d0",
+   "age_minutes": 256,
    "also": [],
-   "score": 6.489
+   "score": 5.163
   },
   {
-   "title": "Samu Aghehowa fa gola alle big di Premier League, ma il Porto lavora al rinnovo",
-   "link": "https://www.tuttomercatoweb.com/calcio-estero/samu-aghehowa-gola-big-premier-league-porto-lavora-rinnovo-2307257",
-   "summary": "Cinquantacinque gol in 92 presenze con la maglia del Porto e un futuro ancora tutto da scrivere.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T22:38:57+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/05/05c3d0cb4eca4c561bf1c8a7119f64eb-81563-oooz0000.jpeg",
-   "id": "b3bfb7780682",
-   "age_minutes": 49,
+   "title": "Donnarumma, dicembre da dimenticare: altro erroraccio contro il Newcastle, ma poi si riscatta",
+   "link": "https://www.tuttojuve.com/altre-notizie/donnarumma-dicembre-dimenticare-erroraccio-newcastle-riscatta-805817",
+   "summary": "Prosegue il momento complicato di Gianluigi Donnarumma in Premier League. Dopo gli errori commessi contro Arsenal e Hull City, il portiere del Manchester City si è reso protagonista di un'altra disattenzione nella sfida contro il Newcastle.",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-26T22:15:17+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/cf/cfa34d604887121cdfff4b023cbe1280-21624-oooz0000.jpeg",
+   "id": "9648e6e0c503"
+  },
+  {
+   "title": "Ramsey, dal flop alla Juve al brillante avvio di carriera in panchina: ora è nel mirino del Bristol City",
+   "link": "https://www.tuttojuve.com/calciomercato/ramsey-flop-juve-brillante-avvio-carriera-panchina-mirino-bristol-city-805815",
+   "summary": "La nuova vita calcistica di Aaron Ramsey sta regalando le prime soddisfazioni all'ex centrocampista della Juventus.",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-26T22:00:09+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/5e/5e4264a789c5ecbbfccd20fe4c034e82-90509-oooz0000.jpeg",
+   "id": "e784774a8691"
+  },
+  {
+   "title": "Udogie verso la permanenza al Tottenham: \"Cerco di ripagare la fiducia. Voglio fare bene qui e tornare in Nazionale\"",
+   "link": "https://www.tuttojuve.com/altre-notizie/udogie-permanenza-tottenham-cerco-ripagare-fiducia-voglio-tornare-nazionale-805814",
+   "summary": "La Juventus potrebbe dover orientare altrove la propria ricerca di un rinforzo sulla corsia mancina.",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-26T21:45:16+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/cf/cf60407f977292c2f1bcc46dbbcbacaf-29634-oooz0000.jpeg",
+   "id": "94f47e85928e"
+  },
+  {
+   "title": "Dybala saluta il 2026: \"Avrei voluto dare di più. Continuerò a lavorare per dare il massimo\"",
+   "link": "https://www.tuttojuve.com/altre-notizie/dybala-saluta-2026-avrei-voluto-dare-piu-continuero-lavorare-dare-massimo-805813",
+   "summary": "La qualificazione in Champions League come momento da ricordare, un rendimento personale al di sotto delle aspettative e il desiderio di voltare pagina.",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-26T21:30:44+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/65/65a11e59238a723799f7f4549567b947-39757-oooz0000.jpeg",
+   "id": "159280d95a3a"
+  },
+  {
+   "title": "Juventus, manca un re degli assist: nessun bianconero nelle prime 28 posizioni, Zhegrova e Conceiçao chiudono la Top 30",
+   "link": "https://www.tuttojuve.com/altre-notizie/juventus-manca-re-assist-bianconero-prime-28-posizioni-zhegrova-conceicao-chiudono-top-30-805812",
+   "summary": "Nessun giocatore della Juventus figura nelle prime 28 posizioni della classifica degli assist della Serie A 2026/27.",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-26T21:15:02+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/69/6950c3571f809c074343a941b605fb25-25784-oooz0000.jpeg",
+   "id": "8b11fd574748"
+  },
+  {
+   "title": "ARTICOLO QUINTO - Spalletti sorriso Champions: la squadra sta con lui",
+   "link": "https://www.tuttojuve.com/articolo-quinto/articolo-spalletti-sorriso-champions-squadra-805755",
+   "summary": "Il blitz dell'Olimpico contro la Roima ha restituito consapevolezza alla Juve, per quanto riguarda l'obiettivo Champions.",
+   "source": "TuttoJuve",
+   "source_weight": 0.8,
+   "scope": "Juventus",
+   "published": "2026-12-26T21:01:00+00:00",
+   "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/ae/ae144c8821c5ad7f31b2160cfd8ca062-97795-oooz0000.jpeg",
+   "id": "7ec735915d81",
+   "age_minutes": 346,
    "also": [],
-   "score": 7.674
-  },
-  {
-   "title": "Alessandro Canovi: “Napoli e Roma, serve il mercato. Fiorentina? Già speso tanto in estate. Gattuso, 2026 schizofrenico”",
-   "link": "https://www.tuttomercatoweb.com/a-tu-per-tu/alessandro-canovi-napoli-roma-serve-mercato-fiorentina-speso-estate-gattuso-2026-schizofrenico-2307314",
-   "summary": "“Chi deve fare mercato? Il Napoli sicuro.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T22:30:49+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/f1/f161b50ac37be5ee0720e5e1c3880d44-90239-oooz0000.jpeg",
-   "id": "092b5e17b0f1",
-   "age_minutes": 57,
-   "also": [],
-   "score": 7.631
-  },
-  {
-   "title": "Una rivoluzione inevitabile. Il futuro del calcio(mercato) sarà sempre più in mano all'AI",
-   "link": "https://www.tuttomercatoweb.com/serie-a/rivoluzione-inevitabile-calcio-mercato-mano-2294996",
-   "summary": "Per certi versi non possiamo sottrarci.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T22:30:00+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/80/80df4eb895af3136bf089667917b2b72-03235-oooz0000.jpeg",
-   "id": "e69e0ac5841f",
-   "age_minutes": 58,
-   "also": [],
-   "score": 7.626
-  },
-  {
-   "title": "Il Marotta pensiero, tra politica del calcio e mercato dell'Inter",
-   "link": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/marotta-pensiero-politica-calcio-mercato-inter-2307311",
-   "summary": "Molti i temi trattati dal presidente dell'Inter, Beppe Marotta, nell'intervista rilasciata a Sky e andata in onda in giornata.",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T22:26:00+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/4c/4cf82b4b2bf7773142f5d7befba74fa0-13969-oooz0000.jpeg",
-   "id": "abc541a6d24d",
-   "age_minutes": 62,
-   "also": [],
-   "score": 7.605
-  },
-  {
-   "title": "Carrarese, Abiuso: \"Prima parte di stagione positiva. Orgogliosi di essere tornati sulla retta via\"",
-   "link": "https://www.tuttomercatoweb.com/serie-b/carrarese-abiuso-prima-stagione-positiva-orgogliosi-tornati-retta-via-2307240",
-   "summary": "Fabio Abiuso, attaccante della Carrarese, è intervenuto ai microfoni ufficiali del club toscano alla vigilia dell’ultima partita del girone d’andata contro il Sudtirol: “Siamo consapevoli delle difficoltà che troveremo in quest’ultima partita dell’anno,...",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T22:23:21+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/e9/e9762d7a60840023c9ab5645c2f33b18-45128-oooz0000.jpeg",
-   "id": "2c7487a3442b"
-  },
-  {
-   "title": "Serie C, in archivio il girone di andata. Promossi e bocciati del Girone C",
-   "link": "https://www.tuttomercatoweb.com/serie-c/serie-c-archivio-girone-andata-promossi-bocciati-girone-2306030",
-   "summary": "Ormai sei giorni fa, era il 20 dicembre, è andato in archivio il girone di andata del campionato di Serie C, che permette di tracciare i primi bilanci dell'anno in vista poi dei primi confronto del 2027; nessuna sommaria conclusione, ovviamente, ci sono...",
-   "source": "TuttoMercatoWeb",
-   "source_weight": 1.3,
-   "scope": "generalista",
-   "published": "2026-12-26T22:15:39+00:00",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/85/8518c52c3653876fa4467bc421be3627-48877-oooz0000.jpeg",
-   "id": "23bc40b45c1c"
+   "score": 4.027
   }
  ],
  "stats": {
